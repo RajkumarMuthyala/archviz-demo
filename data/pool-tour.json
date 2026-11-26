@@ -1,0 +1,67 @@
+{
+  "version": 3,
+  "id": "pool",
+  "name": "Pool deck",
+  "viewer": {
+    "fovDegrees": 75,
+    "minFovDegrees": 40,
+    "maxFovDegrees": 95,
+    "maxPitchDegrees": 85,
+    "fadeMs": 400,
+    "eyeHeightM": 1.6
+  },
+  "plan": {
+    "image": "media/pool/plan.jpg",
+    "widthM": 32.349,
+    "heightM": 26
+  },
+  "variants": [
+    {
+      "id": "day",
+      "name": "Day"
+    }
+  ],
+  "defaultVariantId": "day",
+  "rooms": [
+    {
+      "id": "pool",
+      "name": "Pool deck"
+    }
+  ],
+  "points": [
+    {
+      "id": "pool-a",
+      "roomId": "pool",
+      "xM": 16.175,
+      "yM": 17,
+      "panoramas": {
+        "day": "media/pool/day/pool-a.jpg"
+      },
+      "headingOffsetDegrees": 0,
+      "motion": {
+        "day": [
+          {
+            "id": "left",
+            "video": "media/pool/day/pool-a-left.mp4",
+            "headingDegrees": -52,
+            "pitchDegrees": -8,
+            "widthDegrees": 110,
+            "heightDegrees": 80,
+            "featherDegrees": 4
+          },
+          {
+            "id": "right",
+            "video": "media/pool/day/pool-a-right.mp4",
+            "headingDegrees": 52,
+            "pitchDegrees": -8,
+            "widthDegrees": 110,
+            "heightDegrees": 80,
+            "featherDegrees": 4
+          }
+        ]
+      }
+    }
+  ],
+  "connections": [],
+  "startPointId": "pool-a"
+}
