@@ -1,0 +1,1892 @@
+{
+  "version": 1,
+  "id": "homea",
+  "tourId": "homea",
+  "model": "media/homea/model/model.glb",
+  "sky": "media/homea/model/sky.hdr",
+  "environment": "media/homea/model/environment.hdr",
+  "sunDirection": [
+    0.385,
+    -0.742,
+    -0.549
+  ],
+  "downlights": [
+    {
+      "position": [
+        3.775,
+        3.637,
+        27.758
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lumens": 2400,
+      "kelvin": 6500,
+      "beamDegrees": 110,
+      "innerDegrees": 44,
+      "rangeM": 4.5
+    },
+    {
+      "position": [
+        3.775,
+        3.637,
+        25.808
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lumens": 2400,
+      "kelvin": 6500,
+      "beamDegrees": 110,
+      "innerDegrees": 44,
+      "rangeM": 4.5
+    },
+    {
+      "position": [
+        5.675,
+        3.637,
+        27.758
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lumens": 2400,
+      "kelvin": 6500,
+      "beamDegrees": 110,
+      "innerDegrees": 44,
+      "rangeM": 4.5
+    },
+    {
+      "position": [
+        5.675,
+        3.637,
+        25.808
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lumens": 2400,
+      "kelvin": 6500,
+      "beamDegrees": 110,
+      "innerDegrees": 44,
+      "rangeM": 4.5
+    },
+    {
+      "position": [
+        7.475,
+        3.637,
+        27.758
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lumens": 2400,
+      "kelvin": 6500,
+      "beamDegrees": 110,
+      "innerDegrees": 44,
+      "rangeM": 4.5
+    },
+    {
+      "position": [
+        7.475,
+        3.637,
+        25.808
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lumens": 2400,
+      "kelvin": 6500,
+      "beamDegrees": 110,
+      "innerDegrees": 44,
+      "rangeM": 4.5
+    },
+    {
+      "position": [
+        3.775,
+        3.637,
+        23.508
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lumens": 2400,
+      "kelvin": 6500,
+      "beamDegrees": 110,
+      "innerDegrees": 44,
+      "rangeM": 4.5
+    },
+    {
+      "position": [
+        3.775,
+        3.637,
+        21.658
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lumens": 2400,
+      "kelvin": 6500,
+      "beamDegrees": 110,
+      "innerDegrees": 44,
+      "rangeM": 4.5
+    },
+    {
+      "position": [
+        5.575,
+        3.637,
+        23.508
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lumens": 2400,
+      "kelvin": 6500,
+      "beamDegrees": 110,
+      "innerDegrees": 44,
+      "rangeM": 4.5
+    },
+    {
+      "position": [
+        5.575,
+        3.637,
+        21.658
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lumens": 2400,
+      "kelvin": 6500,
+      "beamDegrees": 110,
+      "innerDegrees": 44,
+      "rangeM": 4.5
+    },
+    {
+      "position": [
+        7.425,
+        3.637,
+        23.508
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lumens": 2400,
+      "kelvin": 6500,
+      "beamDegrees": 110,
+      "innerDegrees": 44,
+      "rangeM": 4.5
+    },
+    {
+      "position": [
+        7.425,
+        3.637,
+        21.658
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lumens": 2400,
+      "kelvin": 6500,
+      "beamDegrees": 110,
+      "innerDegrees": 44,
+      "rangeM": 4.5
+    },
+    {
+      "position": [
+        3.675,
+        3.637,
+        6.958
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lumens": 2400,
+      "kelvin": 6500,
+      "beamDegrees": 110,
+      "innerDegrees": 44,
+      "rangeM": 4.5
+    },
+    {
+      "position": [
+        5.225,
+        3.637,
+        6.958
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lumens": 2400,
+      "kelvin": 6500,
+      "beamDegrees": 110,
+      "innerDegrees": 44,
+      "rangeM": 4.5
+    },
+    {
+      "position": [
+        3.875,
+        3.637,
+        19.458
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lumens": 2400,
+      "kelvin": 6500,
+      "beamDegrees": 110,
+      "innerDegrees": 44,
+      "rangeM": 4.5
+    },
+    {
+      "position": [
+        7.375,
+        3.637,
+        19.458
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lumens": 2400,
+      "kelvin": 6500,
+      "beamDegrees": 110,
+      "innerDegrees": 44,
+      "rangeM": 4.5
+    },
+    {
+      "position": [
+        3.875,
+        3.637,
+        13.258
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lumens": 2400,
+      "kelvin": 6500,
+      "beamDegrees": 110,
+      "innerDegrees": 44,
+      "rangeM": 4.5
+    },
+    {
+      "position": [
+        5.575,
+        3.637,
+        13.258
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lumens": 2400,
+      "kelvin": 6500,
+      "beamDegrees": 110,
+      "innerDegrees": 44,
+      "rangeM": 4.5
+    },
+    {
+      "position": [
+        3.875,
+        3.637,
+        11.258
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lumens": 2400,
+      "kelvin": 6500,
+      "beamDegrees": 110,
+      "innerDegrees": 44,
+      "rangeM": 4.5
+    },
+    {
+      "position": [
+        3.875,
+        3.637,
+        9.408
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lumens": 2400,
+      "kelvin": 6500,
+      "beamDegrees": 110,
+      "innerDegrees": 44,
+      "rangeM": 4.5
+    },
+    {
+      "position": [
+        5.725,
+        3.637,
+        16.758
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lumens": 2400,
+      "kelvin": 6500,
+      "beamDegrees": 110,
+      "innerDegrees": 44,
+      "rangeM": 4.5
+    },
+    {
+      "position": [
+        5.725,
+        3.637,
+        11.258
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lumens": 2400,
+      "kelvin": 6500,
+      "beamDegrees": 110,
+      "innerDegrees": 44,
+      "rangeM": 4.5
+    },
+    {
+      "position": [
+        5.725,
+        3.637,
+        9.408
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lumens": 2400,
+      "kelvin": 6500,
+      "beamDegrees": 110,
+      "innerDegrees": 44,
+      "rangeM": 4.5
+    },
+    {
+      "position": [
+        7.525,
+        3.637,
+        16.758
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lumens": 2400,
+      "kelvin": 6500,
+      "beamDegrees": 110,
+      "innerDegrees": 44,
+      "rangeM": 4.5
+    },
+    {
+      "position": [
+        7.525,
+        3.637,
+        13.108
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lumens": 2400,
+      "kelvin": 6500,
+      "beamDegrees": 110,
+      "innerDegrees": 44,
+      "rangeM": 4.5
+    },
+    {
+      "position": [
+        7.525,
+        3.637,
+        11.258
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lumens": 2400,
+      "kelvin": 6500,
+      "beamDegrees": 110,
+      "innerDegrees": 44,
+      "rangeM": 4.5
+    },
+    {
+      "position": [
+        7.525,
+        3.637,
+        9.408
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lumens": 2400,
+      "kelvin": 6500,
+      "beamDegrees": 110,
+      "innerDegrees": 44,
+      "rangeM": 4.5
+    },
+    {
+      "position": [
+        9.375,
+        3.637,
+        27.808
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lumens": 2400,
+      "kelvin": 6500,
+      "beamDegrees": 110,
+      "innerDegrees": 44,
+      "rangeM": 4.5
+    },
+    {
+      "position": [
+        9.375,
+        3.637,
+        25.958
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lumens": 2400,
+      "kelvin": 6500,
+      "beamDegrees": 110,
+      "innerDegrees": 44,
+      "rangeM": 4.5
+    },
+    {
+      "position": [
+        9.375,
+        3.637,
+        24.108
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lumens": 2400,
+      "kelvin": 6500,
+      "beamDegrees": 110,
+      "innerDegrees": 44,
+      "rangeM": 4.5
+    },
+    {
+      "position": [
+        9.375,
+        3.637,
+        22.258
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lumens": 2400,
+      "kelvin": 6500,
+      "beamDegrees": 110,
+      "innerDegrees": 44,
+      "rangeM": 4.5
+    },
+    {
+      "position": [
+        9.375,
+        3.637,
+        20.458
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lumens": 2400,
+      "kelvin": 6500,
+      "beamDegrees": 110,
+      "innerDegrees": 44,
+      "rangeM": 4.5
+    },
+    {
+      "position": [
+        9.375,
+        3.637,
+        18.608
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lumens": 2400,
+      "kelvin": 6500,
+      "beamDegrees": 110,
+      "innerDegrees": 44,
+      "rangeM": 4.5
+    },
+    {
+      "position": [
+        9.375,
+        3.637,
+        16.758
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lumens": 2400,
+      "kelvin": 6500,
+      "beamDegrees": 110,
+      "innerDegrees": 44,
+      "rangeM": 4.5
+    },
+    {
+      "position": [
+        9.375,
+        3.637,
+        14.958
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lumens": 2400,
+      "kelvin": 6500,
+      "beamDegrees": 110,
+      "innerDegrees": 44,
+      "rangeM": 4.5
+    },
+    {
+      "position": [
+        9.375,
+        3.637,
+        13.108
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lumens": 2400,
+      "kelvin": 6500,
+      "beamDegrees": 110,
+      "innerDegrees": 44,
+      "rangeM": 4.5
+    },
+    {
+      "position": [
+        9.375,
+        3.637,
+        11.258
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lumens": 2400,
+      "kelvin": 6500,
+      "beamDegrees": 110,
+      "innerDegrees": 44,
+      "rangeM": 4.5
+    },
+    {
+      "position": [
+        11.175,
+        3.637,
+        27.808
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lumens": 2400,
+      "kelvin": 6500,
+      "beamDegrees": 110,
+      "innerDegrees": 44,
+      "rangeM": 4.5
+    },
+    {
+      "position": [
+        11.175,
+        3.637,
+        25.958
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lumens": 2400,
+      "kelvin": 6500,
+      "beamDegrees": 110,
+      "innerDegrees": 44,
+      "rangeM": 4.5
+    },
+    {
+      "position": [
+        11.175,
+        3.637,
+        24.108
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lumens": 2400,
+      "kelvin": 6500,
+      "beamDegrees": 110,
+      "innerDegrees": 44,
+      "rangeM": 4.5
+    },
+    {
+      "position": [
+        11.175,
+        3.637,
+        22.258
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lumens": 2400,
+      "kelvin": 6500,
+      "beamDegrees": 110,
+      "innerDegrees": 44,
+      "rangeM": 4.5
+    },
+    {
+      "position": [
+        11.175,
+        3.637,
+        20.458
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lumens": 2400,
+      "kelvin": 6500,
+      "beamDegrees": 110,
+      "innerDegrees": 44,
+      "rangeM": 4.5
+    },
+    {
+      "position": [
+        11.175,
+        3.637,
+        18.608
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lumens": 2400,
+      "kelvin": 6500,
+      "beamDegrees": 110,
+      "innerDegrees": 44,
+      "rangeM": 4.5
+    },
+    {
+      "position": [
+        11.175,
+        3.637,
+        16.758
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lumens": 2400,
+      "kelvin": 6500,
+      "beamDegrees": 110,
+      "innerDegrees": 44,
+      "rangeM": 4.5
+    },
+    {
+      "position": [
+        11.175,
+        3.637,
+        14.958
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lumens": 2400,
+      "kelvin": 6500,
+      "beamDegrees": 110,
+      "innerDegrees": 44,
+      "rangeM": 4.5
+    },
+    {
+      "position": [
+        11.175,
+        3.637,
+        13.108
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lumens": 2400,
+      "kelvin": 6500,
+      "beamDegrees": 110,
+      "innerDegrees": 44,
+      "rangeM": 4.5
+    },
+    {
+      "position": [
+        11.175,
+        3.637,
+        11.258
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lumens": 2400,
+      "kelvin": 6500,
+      "beamDegrees": 110,
+      "innerDegrees": 44,
+      "rangeM": 4.5
+    },
+    {
+      "position": [
+        12.975,
+        3.637,
+        27.808
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lumens": 2400,
+      "kelvin": 6500,
+      "beamDegrees": 110,
+      "innerDegrees": 44,
+      "rangeM": 4.5
+    },
+    {
+      "position": [
+        12.975,
+        3.637,
+        25.958
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lumens": 2400,
+      "kelvin": 6500,
+      "beamDegrees": 110,
+      "innerDegrees": 44,
+      "rangeM": 4.5
+    },
+    {
+      "position": [
+        12.975,
+        3.637,
+        24.108
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lumens": 2400,
+      "kelvin": 6500,
+      "beamDegrees": 110,
+      "innerDegrees": 44,
+      "rangeM": 4.5
+    },
+    {
+      "position": [
+        12.975,
+        3.637,
+        22.258
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lumens": 2400,
+      "kelvin": 6500,
+      "beamDegrees": 110,
+      "innerDegrees": 44,
+      "rangeM": 4.5
+    },
+    {
+      "position": [
+        12.975,
+        3.637,
+        20.458
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lumens": 2400,
+      "kelvin": 6500,
+      "beamDegrees": 110,
+      "innerDegrees": 44,
+      "rangeM": 4.5
+    },
+    {
+      "position": [
+        14.825,
+        3.637,
+        24.108
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lumens": 2400,
+      "kelvin": 6500,
+      "beamDegrees": 110,
+      "innerDegrees": 44,
+      "rangeM": 4.5
+    },
+    {
+      "position": [
+        16.625,
+        3.637,
+        27.808
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lumens": 2400,
+      "kelvin": 6500,
+      "beamDegrees": 110,
+      "innerDegrees": 44,
+      "rangeM": 4.5
+    },
+    {
+      "position": [
+        16.625,
+        3.637,
+        25.958
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lumens": 2400,
+      "kelvin": 6500,
+      "beamDegrees": 110,
+      "innerDegrees": 44,
+      "rangeM": 4.5
+    },
+    {
+      "position": [
+        16.625,
+        3.637,
+        24.108
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lumens": 2400,
+      "kelvin": 6500,
+      "beamDegrees": 110,
+      "innerDegrees": 44,
+      "rangeM": 4.5
+    },
+    {
+      "position": [
+        18.475,
+        3.637,
+        27.808
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lumens": 2400,
+      "kelvin": 6500,
+      "beamDegrees": 110,
+      "innerDegrees": 44,
+      "rangeM": 4.5
+    },
+    {
+      "position": [
+        18.475,
+        3.637,
+        25.958
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lumens": 2400,
+      "kelvin": 6500,
+      "beamDegrees": 110,
+      "innerDegrees": 44,
+      "rangeM": 4.5
+    },
+    {
+      "position": [
+        18.475,
+        3.637,
+        24.108
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lumens": 2400,
+      "kelvin": 6500,
+      "beamDegrees": 110,
+      "innerDegrees": 44,
+      "rangeM": 4.5
+    },
+    {
+      "position": [
+        7.325,
+        3.637,
+        6.858
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lumens": 2400,
+      "kelvin": 6500,
+      "beamDegrees": 110,
+      "innerDegrees": 44,
+      "rangeM": 4.5
+    },
+    {
+      "position": [
+        9.625,
+        3.637,
+        8.658
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lumens": 2400,
+      "kelvin": 6500,
+      "beamDegrees": 110,
+      "innerDegrees": 44,
+      "rangeM": 4.5
+    },
+    {
+      "position": [
+        9.625,
+        3.637,
+        6.558
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lumens": 2400,
+      "kelvin": 6500,
+      "beamDegrees": 110,
+      "innerDegrees": 44,
+      "rangeM": 4.5
+    },
+    {
+      "position": [
+        11.675,
+        3.637,
+        8.658
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lumens": 2400,
+      "kelvin": 6500,
+      "beamDegrees": 110,
+      "innerDegrees": 44,
+      "rangeM": 4.5
+    },
+    {
+      "position": [
+        11.675,
+        3.637,
+        6.558
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lumens": 2400,
+      "kelvin": 6500,
+      "beamDegrees": 110,
+      "innerDegrees": 44,
+      "rangeM": 4.5
+    },
+    {
+      "position": [
+        14.125,
+        3.637,
+        7.858
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lumens": 2400,
+      "kelvin": 6500,
+      "beamDegrees": 110,
+      "innerDegrees": 44,
+      "rangeM": 4.5
+    },
+    {
+      "position": [
+        14.125,
+        3.637,
+        6.258
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lumens": 2400,
+      "kelvin": 6500,
+      "beamDegrees": 110,
+      "innerDegrees": 44,
+      "rangeM": 4.5
+    },
+    {
+      "position": [
+        16.175,
+        3.637,
+        11.058
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lumens": 2400,
+      "kelvin": 6500,
+      "beamDegrees": 110,
+      "innerDegrees": 44,
+      "rangeM": 4.5
+    },
+    {
+      "position": [
+        16.175,
+        3.637,
+        7.858
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lumens": 2400,
+      "kelvin": 6500,
+      "beamDegrees": 110,
+      "innerDegrees": 44,
+      "rangeM": 4.5
+    },
+    {
+      "position": [
+        16.175,
+        3.637,
+        6.258
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lumens": 2400,
+      "kelvin": 6500,
+      "beamDegrees": 110,
+      "innerDegrees": 44,
+      "rangeM": 4.5
+    },
+    {
+      "position": [
+        18.275,
+        3.637,
+        7.858
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lumens": 2400,
+      "kelvin": 6500,
+      "beamDegrees": 110,
+      "innerDegrees": 44,
+      "rangeM": 4.5
+    },
+    {
+      "position": [
+        18.275,
+        3.637,
+        6.258
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lumens": 2400,
+      "kelvin": 6500,
+      "beamDegrees": 110,
+      "innerDegrees": 44,
+      "rangeM": 4.5
+    },
+    {
+      "position": [
+        13.875,
+        3.637,
+        15.258
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lumens": 2400,
+      "kelvin": 6500,
+      "beamDegrees": 110,
+      "innerDegrees": 44,
+      "rangeM": 4.5
+    },
+    {
+      "position": [
+        14.075,
+        3.637,
+        12.908
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lumens": 2400,
+      "kelvin": 6500,
+      "beamDegrees": 110,
+      "innerDegrees": 44,
+      "rangeM": 4.5
+    },
+    {
+      "position": [
+        15.925,
+        3.637,
+        12.908
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lumens": 2400,
+      "kelvin": 6500,
+      "beamDegrees": 110,
+      "innerDegrees": 44,
+      "rangeM": 4.5
+    },
+    {
+      "position": [
+        16.025,
+        3.637,
+        19.058
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lumens": 2400,
+      "kelvin": 6500,
+      "beamDegrees": 110,
+      "innerDegrees": 44,
+      "rangeM": 4.5
+    },
+    {
+      "position": [
+        16.025,
+        3.637,
+        17.158
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lumens": 2400,
+      "kelvin": 6500,
+      "beamDegrees": 110,
+      "innerDegrees": 44,
+      "rangeM": 4.5
+    },
+    {
+      "position": [
+        18.225,
+        3.637,
+        19.058
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lumens": 2400,
+      "kelvin": 6500,
+      "beamDegrees": 110,
+      "innerDegrees": 44,
+      "rangeM": 4.5
+    },
+    {
+      "position": [
+        18.225,
+        3.637,
+        17.158
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lumens": 2400,
+      "kelvin": 6500,
+      "beamDegrees": 110,
+      "innerDegrees": 44,
+      "rangeM": 4.5
+    },
+    {
+      "position": [
+        16.125,
+        3.637,
+        21.708
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lumens": 2400,
+      "kelvin": 6500,
+      "beamDegrees": 110,
+      "innerDegrees": 44,
+      "rangeM": 4.5
+    },
+    {
+      "position": [
+        18.225,
+        3.637,
+        21.708
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lumens": 2400,
+      "kelvin": 6500,
+      "beamDegrees": 110,
+      "innerDegrees": 44,
+      "rangeM": 4.5
+    }
+  ],
+  "washers": [
+    {
+      "position": [
+        5.65,
+        3.647,
+        24.908
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "along": [
+        1,
+        0,
+        0
+      ],
+      "lengthM": 5.1,
+      "widthM": 0.03,
+      "lumens": 4080.002,
+      "kelvin": 6500
+    },
+    {
+      "position": [
+        5.625,
+        3.647,
+        28.658
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "along": [
+        -1,
+        0,
+        0
+      ],
+      "lengthM": 5.05,
+      "widthM": 0.03,
+      "lumens": 4040.001,
+      "kelvin": 6500
+    },
+    {
+      "position": [
+        5.625,
+        3.647,
+        24.408
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "along": [
+        -1,
+        0,
+        0
+      ],
+      "lengthM": 5.05,
+      "widthM": 0.03,
+      "lumens": 4040.001,
+      "kelvin": 6500
+    },
+    {
+      "position": [
+        4.85,
+        3.647,
+        20.808
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "along": [
+        1,
+        0,
+        0
+      ],
+      "lengthM": 3.5,
+      "widthM": 0.03,
+      "lumens": 2800,
+      "kelvin": 6500
+    },
+    {
+      "position": [
+        4.5,
+        3.647,
+        5.658
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "along": [
+        1,
+        0,
+        0
+      ],
+      "lengthM": 2.8,
+      "widthM": 0.03,
+      "lumens": 2240.002,
+      "kelvin": 6500
+    },
+    {
+      "position": [
+        5.975,
+        3.647,
+        6.883
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "along": [
+        0,
+        0,
+        1
+      ],
+      "lengthM": 2.3,
+      "widthM": 0.03,
+      "lumens": 1840,
+      "kelvin": 6500
+    },
+    {
+      "position": [
+        4.8,
+        3.647,
+        20.308
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "along": [
+        -1,
+        0,
+        0
+      ],
+      "lengthM": 3.4,
+      "widthM": 0.03,
+      "lumens": 2720.001,
+      "kelvin": 6500
+    },
+    {
+      "position": [
+        4.325,
+        3.647,
+        18.458
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "along": [
+        1,
+        0,
+        0
+      ],
+      "lengthM": 2.45,
+      "widthM": 0.03,
+      "lumens": 1960.001,
+      "kelvin": 6500
+    },
+    {
+      "position": [
+        4.725,
+        3.647,
+        14.058
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "along": [
+        -1,
+        0,
+        0
+      ],
+      "lengthM": 3.25,
+      "widthM": 0.03,
+      "lumens": 2600,
+      "kelvin": 6500
+    },
+    {
+      "position": [
+        11.625,
+        3.647,
+        28.658
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "along": [
+        -1,
+        0,
+        0
+      ],
+      "lengthM": 5.65,
+      "widthM": 0.03,
+      "lumens": 4520.001,
+      "kelvin": 6500
+    },
+    {
+      "position": [
+        12.675,
+        3.647,
+        14.033
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "along": [
+        0,
+        0,
+        1
+      ],
+      "lengthM": 5.4,
+      "widthM": 0.03,
+      "lumens": 4320,
+      "kelvin": 6500
+    },
+    {
+      "position": [
+        6.375,
+        3.647,
+        6.883
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "along": [
+        0,
+        0,
+        -1
+      ],
+      "lengthM": 2.3,
+      "widthM": 0.03,
+      "lumens": 1840,
+      "kelvin": 6500
+    },
+    {
+      "position": [
+        7.3,
+        3.647,
+        5.658
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "along": [
+        1,
+        0,
+        0
+      ],
+      "lengthM": 1.7,
+      "widthM": 0.03,
+      "lumens": 1359.999,
+      "kelvin": 6500
+    },
+    {
+      "position": [
+        12.675,
+        3.647,
+        7.633
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "along": [
+        0,
+        0,
+        1
+      ],
+      "lengthM": 3.8,
+      "widthM": 0.03,
+      "lumens": 3040,
+      "kelvin": 6500
+    },
+    {
+      "position": [
+        11.375,
+        3.647,
+        9.608
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "along": [
+        -1,
+        0,
+        0
+      ],
+      "lengthM": 2.45,
+      "widthM": 0.03,
+      "lumens": 1960.001,
+      "kelvin": 6500
+    },
+    {
+      "position": [
+        13.225,
+        3.647,
+        7.908
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "along": [
+        0,
+        0,
+        -1
+      ],
+      "lengthM": 4.35,
+      "widthM": 0.03,
+      "lumens": 3480,
+      "kelvin": 6500
+    },
+    {
+      "position": [
+        19.275,
+        3.647,
+        7.633
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "along": [
+        0,
+        0,
+        1
+      ],
+      "lengthM": 3.8,
+      "widthM": 0.03,
+      "lumens": 3040,
+      "kelvin": 6500
+    },
+    {
+      "position": [
+        15,
+        3.647,
+        13.758
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "along": [
+        -1,
+        0,
+        0
+      ],
+      "lengthM": 3.4,
+      "widthM": 0.03,
+      "lumens": 2720.001,
+      "kelvin": 6500
+    },
+    {
+      "position": [
+        14.225,
+        3.647,
+        12.108
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "along": [
+        1,
+        0,
+        0
+      ],
+      "lengthM": 1.85,
+      "widthM": 0.03,
+      "lumens": 1480,
+      "kelvin": 6500
+    },
+    {
+      "position": [
+        17.175,
+        3.647,
+        19.958
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "along": [
+        -1,
+        0,
+        0
+      ],
+      "lengthM": 4.05,
+      "widthM": 0.03,
+      "lumens": 3240.001,
+      "kelvin": 6500
+    },
+    {
+      "position": [
+        19.275,
+        3.647,
+        18.158
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "along": [
+        0,
+        0,
+        1
+      ],
+      "lengthM": 3.45,
+      "widthM": 0.03,
+      "lumens": 2760,
+      "kelvin": 6500
+    },
+    {
+      "position": [
+        17.175,
+        3.647,
+        20.508
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "along": [
+        1,
+        0,
+        0
+      ],
+      "lengthM": 4.05,
+      "widthM": 0.03,
+      "lumens": 3240.001,
+      "kelvin": 6500
+    },
+    {
+      "position": [
+        17.15,
+        3.647,
+        22.808
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "along": [
+        -1,
+        0,
+        0
+      ],
+      "lengthM": 2.2,
+      "widthM": 0.03,
+      "lumens": 1759.999,
+      "kelvin": 6500
+    }
+  ],
+  "variants": [
+    {
+      "id": "day",
+      "exposureEV100": 6.6,
+      "sunLux": 84889.89,
+      "sunColour": [
+        0.99,
+        1,
+        0.912
+      ],
+      "lampShare": 0,
+      "whiteBalance": 20,
+      "skyShare": 0.01,
+      "windowPullStops": 4,
+      "nearestLamps": 0
+    },
+    {
+      "id": "lit",
+      "exposureEV100": 6.6,
+      "sunLux": 84889.89,
+      "sunColour": [
+        0.99,
+        1,
+        0.912
+      ],
+      "lampShare": 1,
+      "whiteBalance": 0,
+      "skyShare": 0.01,
+      "windowPullStops": 4,
+      "nearestLamps": 16
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+# Media is binary: never converted between line endings
+*.hdr binary
+*.glb binary
+*.jpg binary
+*.png binary
+*.mp4 binary
