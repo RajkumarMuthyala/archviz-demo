@@ -199,8 +199,6 @@
     { "id": "t2-floor-46", "name": "Floor 46", "towerId": "2", "mapValue": 194 }
   ],
   "tours": [
-    { "tourId": "flat1", "name": "Flat 1 (test)" },
-    { "tourId": "deck", "name": "Pool deck (motion test)" },
     { "tourId": "homea", "name": "Home A, first floor" },
     { "tourId": "pool", "name": "Pool deck" }
   ],

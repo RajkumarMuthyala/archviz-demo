@@ -9,7 +9,7 @@
   ],
   "layouts": [
     { "id": "studio", "name": "Studio", "bedrooms": 0, "bathrooms": 1 },
-    { "id": "one-bed", "name": "One bedroom", "bedrooms": 1, "bathrooms": 1, "planImage": "media/flat1/plan.jpg", "tourId": "flat1" },
+    { "id": "one-bed", "name": "One bedroom", "bedrooms": 1, "bathrooms": 1, "planImage": "media/homea/plan.jpg", "tourId": "homea" },
     { "id": "two-bed", "name": "Two bedroom", "bedrooms": 2, "bathrooms": 2 },
     { "id": "three-bed", "name": "Three bedroom", "bedrooms": 3, "bathrooms": 2 }
   ],

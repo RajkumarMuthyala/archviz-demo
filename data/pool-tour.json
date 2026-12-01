@@ -3,9 +3,9 @@
   "id": "pool",
   "name": "Pool deck",
   "viewer": {
-    "fovDegrees": 75,
+    "fovDegrees": 90,
     "minFovDegrees": 40,
-    "maxFovDegrees": 95,
+    "maxFovDegrees": 110,
     "maxPitchDegrees": 85,
     "fadeMs": 400,
     "eyeHeightM": 1.6
@@ -43,19 +43,19 @@
           {
             "id": "left",
             "video": "media/pool/day/pool-a-left.mp4",
-            "headingDegrees": -52,
-            "pitchDegrees": -8,
-            "widthDegrees": 110,
-            "heightDegrees": 80,
+            "headingDegrees": -46,
+            "pitchDegrees": -10,
+            "widthDegrees": 120,
+            "heightDegrees": 95,
             "featherDegrees": 4
           },
           {
             "id": "right",
             "video": "media/pool/day/pool-a-right.mp4",
-            "headingDegrees": 52,
-            "pitchDegrees": -8,
-            "widthDegrees": 110,
-            "heightDegrees": 80,
+            "headingDegrees": 46,
+            "pitchDegrees": -10,
+            "widthDegrees": 120,
+            "heightDegrees": 95,
             "featherDegrees": 4
           }
         ]

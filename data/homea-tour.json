@@ -3,9 +3,9 @@
   "id": "homea",
   "name": "Home A (first floor)",
   "viewer": {
-    "fovDegrees": 75,
+    "fovDegrees": 90,
     "minFovDegrees": 40,
-    "maxFovDegrees": 95,
+    "maxFovDegrees": 110,
     "maxPitchDegrees": 85,
     "fadeMs": 400,
     "eyeHeightM": 1.6
@@ -18,7 +18,11 @@
   "variants": [
     {
       "id": "day",
-      "name": "Day"
+      "name": "Daylight"
+    },
+    {
+      "id": "lit",
+      "name": "Lights on"
     }
   ],
   "defaultVariantId": "day",
@@ -79,7 +83,8 @@
       "xM": 13.425,
       "yM": 23.808,
       "panoramas": {
-        "day": "media/homea/day/hall-a.jpg"
+        "day": "media/homea/day/hall-a.jpg",
+        "lit": "media/homea/lit/hall-a.jpg"
       },
       "headingOffsetDegrees": 0
     },
@@ -89,7 +94,8 @@
       "xM": 9.825,
       "yM": 17.808,
       "panoramas": {
-        "day": "media/homea/day/hall-b.jpg"
+        "day": "media/homea/day/hall-b.jpg",
+        "lit": "media/homea/lit/hall-b.jpg"
       },
       "headingOffsetDegrees": 0
     },
@@ -99,7 +105,8 @@
       "xM": 8.625,
       "yM": 11.408,
       "panoramas": {
-        "day": "media/homea/day/hall-c.jpg"
+        "day": "media/homea/day/hall-c.jpg",
+        "lit": "media/homea/lit/hall-c.jpg"
       },
       "headingOffsetDegrees": 0
     },
@@ -109,7 +116,8 @@
       "xM": 16.225,
       "yM": 24.208,
       "panoramas": {
-        "day": "media/homea/day/hall-d.jpg"
+        "day": "media/homea/day/hall-d.jpg",
+        "lit": "media/homea/lit/hall-d.jpg"
       },
       "headingOffsetDegrees": 0
     },
@@ -119,7 +127,8 @@
       "xM": 6.825,
       "yM": 26.008,
       "panoramas": {
-        "day": "media/homea/day/room02-a.jpg"
+        "day": "media/homea/day/room02-a.jpg",
+        "lit": "media/homea/lit/room02-a.jpg"
       },
       "headingOffsetDegrees": 0
     },
@@ -129,7 +138,8 @@
       "xM": 6.625,
       "yM": 23.208,
       "panoramas": {
-        "day": "media/homea/day/room03-a.jpg"
+        "day": "media/homea/day/room03-a.jpg",
+        "lit": "media/homea/lit/room03-a.jpg"
       },
       "headingOffsetDegrees": 0
     },
@@ -139,7 +149,8 @@
       "xM": 10.625,
       "yM": 7.608,
       "panoramas": {
-        "day": "media/homea/day/room04-a.jpg"
+        "day": "media/homea/day/room04-a.jpg",
+        "lit": "media/homea/lit/room04-a.jpg"
       },
       "headingOffsetDegrees": 0
     },
@@ -149,7 +160,8 @@
       "xM": 16.625,
       "yM": 19.408,
       "panoramas": {
-        "day": "media/homea/day/room05-a.jpg"
+        "day": "media/homea/day/room05-a.jpg",
+        "lit": "media/homea/lit/room05-a.jpg"
       },
       "headingOffsetDegrees": 0
     },
@@ -159,7 +171,8 @@
       "xM": 17.225,
       "yM": 21.608,
       "panoramas": {
-        "day": "media/homea/day/room06-a.jpg"
+        "day": "media/homea/day/room06-a.jpg",
+        "lit": "media/homea/lit/room06-a.jpg"
       },
       "headingOffsetDegrees": 0
     },
@@ -169,7 +182,8 @@
       "xM": 7.025,
       "yM": 19.008,
       "panoramas": {
-        "day": "media/homea/day/room07-a.jpg"
+        "day": "media/homea/day/room07-a.jpg",
+        "lit": "media/homea/lit/room07-a.jpg"
       },
       "headingOffsetDegrees": 0
     },
@@ -179,7 +193,8 @@
       "xM": 4.025,
       "yM": 7.408,
       "panoramas": {
-        "day": "media/homea/day/room08-a.jpg"
+        "day": "media/homea/day/room08-a.jpg",
+        "lit": "media/homea/lit/room08-a.jpg"
       },
       "headingOffsetDegrees": 0
     },
@@ -189,7 +204,8 @@
       "xM": 7.225,
       "yM": 6.408,
       "panoramas": {
-        "day": "media/homea/day/room11-a.jpg"
+        "day": "media/homea/day/room11-a.jpg",
+        "lit": "media/homea/lit/room11-a.jpg"
       },
       "headingOffsetDegrees": 0
     },
@@ -199,7 +215,8 @@
       "xM": 13.775,
       "yM": 10.308,
       "panoramas": {
-        "day": "media/homea/day/room01-a.jpg"
+        "day": "media/homea/day/room01-a.jpg",
+        "lit": "media/homea/lit/room01-a.jpg"
       },
       "headingOffsetDegrees": 0
     },
@@ -209,7 +226,8 @@
       "xM": 15.825,
       "yM": 8.008,
       "panoramas": {
-        "day": "media/homea/day/room01-b.jpg"
+        "day": "media/homea/day/room01-b.jpg",
+        "lit": "media/homea/lit/room01-b.jpg"
       },
       "headingOffsetDegrees": 0
     },
@@ -219,7 +237,8 @@
       "xM": 15.425,
       "yM": 13.008,
       "panoramas": {
-        "day": "media/homea/day/room09-a.jpg"
+        "day": "media/homea/day/room09-a.jpg",
+        "lit": "media/homea/lit/room09-a.jpg"
       },
       "headingOffsetDegrees": 0
     },
@@ -229,7 +248,8 @@
       "xM": 4.825,
       "yM": 11.508,
       "panoramas": {
-        "day": "media/homea/day/hall-e.jpg"
+        "day": "media/homea/day/hall-e.jpg",
+        "lit": "media/homea/lit/hall-e.jpg"
       },
       "headingOffsetDegrees": 0
     },
@@ -239,7 +259,8 @@
       "xM": 4.825,
       "yM": 13.208,
       "panoramas": {
-        "day": "media/homea/day/room10-a.jpg"
+        "day": "media/homea/day/room10-a.jpg",
+        "lit": "media/homea/lit/room10-a.jpg"
       },
       "headingOffsetDegrees": 0
     }
