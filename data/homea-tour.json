@@ -74,6 +74,22 @@
     {
       "id": "room11",
       "name": "Room 11"
+    },
+    {
+      "id": "balcony-front",
+      "name": "Front balcony"
+    },
+    {
+      "id": "balcony-back",
+      "name": "Back balcony"
+    },
+    {
+      "id": "balcony-left",
+      "name": "Left balcony"
+    },
+    {
+      "id": "balcony-right",
+      "name": "Right balcony"
     }
   ],
   "points": [
@@ -263,9 +279,65 @@
         "lit": "media/homea/lit/room10-a.jpg"
       },
       "headingOffsetDegrees": 0
+    },
+    {
+      "id": "balcony-front-a",
+      "roomId": "balcony-front",
+      "xM": 10.625,
+      "yM": 31.608,
+      "panoramas": {
+        "day": "media/homea/day/balcony-front-a.jpg",
+        "lit": "media/homea/lit/balcony-front-a.jpg"
+      },
+      "headingOffsetDegrees": 0
+    },
+    {
+      "id": "balcony-back-a",
+      "roomId": "balcony-back",
+      "xM": 10.425,
+      "yM": 2.808,
+      "panoramas": {
+        "day": "media/homea/day/balcony-back-a.jpg",
+        "lit": "media/homea/lit/balcony-back-a.jpg"
+      },
+      "headingOffsetDegrees": 0
+    },
+    {
+      "id": "balcony-left-a",
+      "roomId": "balcony-left",
+      "xM": 3.025,
+      "yM": 17.408,
+      "panoramas": {
+        "day": "media/homea/day/balcony-left-a.jpg",
+        "lit": "media/homea/lit/balcony-left-a.jpg"
+      },
+      "headingOffsetDegrees": 0
+    },
+    {
+      "id": "balcony-right-a",
+      "roomId": "balcony-right",
+      "xM": 17.025,
+      "yM": 4.608,
+      "panoramas": {
+        "day": "media/homea/day/balcony-right-a.jpg",
+        "lit": "media/homea/lit/balcony-right-a.jpg"
+      },
+      "headingOffsetDegrees": 0
     }
   ],
   "connections": [
+    [
+      "balcony-back-a",
+      "balcony-right-a"
+    ],
+    [
+      "balcony-front-a",
+      "hall-a"
+    ],
+    [
+      "balcony-front-a",
+      "room02-a"
+    ],
     [
       "hall-a",
       "hall-b"
@@ -281,6 +353,10 @@
     [
       "hall-a",
       "room03-a"
+    ],
+    [
+      "hall-b",
+      "balcony-left-a"
     ],
     [
       "hall-b",
@@ -325,6 +401,10 @@
     [
       "room03-a",
       "room07-a"
+    ],
+    [
+      "room04-a",
+      "balcony-back-a"
     ],
     [
       "room04-a",
