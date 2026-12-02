@@ -3,6 +3,7 @@
   "id": "homea",
   "tourId": "homea",
   "model": "media/homea/model/model.glb",
+  "modelBytes": 7714472,
   "sky": "media/homea/model/sky.jpg",
   "skyLog2": [
     10.658,
@@ -1390,6 +1391,16 @@
     }
   ],
   "washers": [],
+  "glows": [
+    {
+      "material": "HangingLampRound",
+      "nits": 550
+    },
+    {
+      "material": "HangingLampOval",
+      "nits": 550
+    }
+  ],
   "outdoors": {
     "rooms": [
       "balcony-front",
@@ -1414,15 +1425,23 @@
       "skyShare": 0.01,
       "windowPullStops": 4,
       "nearestLamps": 0,
+      "glowShare": 0.9,
       "lightmaps": {
         "files": [
-          "media/homea/model/lightmap-day-0.jpg",
-          "media/homea/model/lightmap-day-1.jpg"
+          {
+            "light": "media/homea/model/lightmap-day-0.webp",
+            "colour": "media/homea/model/lightmap-day-0-colour.jpg"
+          },
+          {
+            "light": "media/homea/model/lightmap-day-1.webp",
+            "colour": "media/homea/model/lightmap-day-1-colour.jpg"
+          }
         ],
         "log2": [
-          1.073,
-          15.073
-        ]
+          -2.958,
+          15.042
+        ],
+        "colourStops": 2
       }
     },
     {
@@ -1439,15 +1458,23 @@
       "skyShare": 0.01,
       "windowPullStops": 4,
       "nearestLamps": 16,
+      "glowShare": 1,
       "lightmaps": {
         "files": [
-          "media/homea/model/lightmap-lit-0.jpg",
-          "media/homea/model/lightmap-lit-1.jpg"
+          {
+            "light": "media/homea/model/lightmap-lit-0.webp",
+            "colour": "media/homea/model/lightmap-lit-0-colour.jpg"
+          },
+          {
+            "light": "media/homea/model/lightmap-lit-1.webp",
+            "colour": "media/homea/model/lightmap-lit-1-colour.jpg"
+          }
         ],
         "log2": [
-          1.453,
-          15.453
-        ]
+          -2.958,
+          15.042
+        ],
+        "colourStops": 2
       }
     }
   ]
