@@ -3,7 +3,7 @@
   "id": "homea",
   "tourId": "homea",
   "model": "media/homea/model/model.glb",
-  "modelBytes": 7714472,
+  "modelBytes": 7709736,
   "sky": "media/homea/model/sky.jpg",
   "skyLog2": [
     10.658,
@@ -492,57 +492,6 @@
       "position": [
         9.375,
         3.637,
-        27.808
-      ],
-      "direction": [
-        0,
-        -1,
-        0
-      ],
-      "lumens": 2400,
-      "kelvin": 6500,
-      "beamDegrees": 110,
-      "innerDegrees": 44,
-      "rangeM": 4.5
-    },
-    {
-      "position": [
-        9.375,
-        3.637,
-        25.958
-      ],
-      "direction": [
-        0,
-        -1,
-        0
-      ],
-      "lumens": 2400,
-      "kelvin": 6500,
-      "beamDegrees": 110,
-      "innerDegrees": 44,
-      "rangeM": 4.5
-    },
-    {
-      "position": [
-        9.375,
-        3.637,
-        24.108
-      ],
-      "direction": [
-        0,
-        -1,
-        0
-      ],
-      "lumens": 2400,
-      "kelvin": 6500,
-      "beamDegrees": 110,
-      "innerDegrees": 44,
-      "rangeM": 4.5
-    },
-    {
-      "position": [
-        9.375,
-        3.637,
         22.258
       ],
       "direction": [
@@ -594,109 +543,7 @@
       "position": [
         9.375,
         3.637,
-        16.758
-      ],
-      "direction": [
-        0,
-        -1,
-        0
-      ],
-      "lumens": 2400,
-      "kelvin": 6500,
-      "beamDegrees": 110,
-      "innerDegrees": 44,
-      "rangeM": 4.5
-    },
-    {
-      "position": [
-        9.375,
-        3.637,
-        14.958
-      ],
-      "direction": [
-        0,
-        -1,
-        0
-      ],
-      "lumens": 2400,
-      "kelvin": 6500,
-      "beamDegrees": 110,
-      "innerDegrees": 44,
-      "rangeM": 4.5
-    },
-    {
-      "position": [
-        9.375,
-        3.637,
-        13.108
-      ],
-      "direction": [
-        0,
-        -1,
-        0
-      ],
-      "lumens": 2400,
-      "kelvin": 6500,
-      "beamDegrees": 110,
-      "innerDegrees": 44,
-      "rangeM": 4.5
-    },
-    {
-      "position": [
-        9.375,
-        3.637,
         11.258
-      ],
-      "direction": [
-        0,
-        -1,
-        0
-      ],
-      "lumens": 2400,
-      "kelvin": 6500,
-      "beamDegrees": 110,
-      "innerDegrees": 44,
-      "rangeM": 4.5
-    },
-    {
-      "position": [
-        11.175,
-        3.637,
-        27.808
-      ],
-      "direction": [
-        0,
-        -1,
-        0
-      ],
-      "lumens": 2400,
-      "kelvin": 6500,
-      "beamDegrees": 110,
-      "innerDegrees": 44,
-      "rangeM": 4.5
-    },
-    {
-      "position": [
-        11.175,
-        3.637,
-        25.958
-      ],
-      "direction": [
-        0,
-        -1,
-        0
-      ],
-      "lumens": 2400,
-      "kelvin": 6500,
-      "beamDegrees": 110,
-      "innerDegrees": 44,
-      "rangeM": 4.5
-    },
-    {
-      "position": [
-        11.175,
-        3.637,
-        24.108
       ],
       "direction": [
         0,
@@ -764,109 +611,7 @@
       "position": [
         11.175,
         3.637,
-        16.758
-      ],
-      "direction": [
-        0,
-        -1,
-        0
-      ],
-      "lumens": 2400,
-      "kelvin": 6500,
-      "beamDegrees": 110,
-      "innerDegrees": 44,
-      "rangeM": 4.5
-    },
-    {
-      "position": [
-        11.175,
-        3.637,
-        14.958
-      ],
-      "direction": [
-        0,
-        -1,
-        0
-      ],
-      "lumens": 2400,
-      "kelvin": 6500,
-      "beamDegrees": 110,
-      "innerDegrees": 44,
-      "rangeM": 4.5
-    },
-    {
-      "position": [
-        11.175,
-        3.637,
-        13.108
-      ],
-      "direction": [
-        0,
-        -1,
-        0
-      ],
-      "lumens": 2400,
-      "kelvin": 6500,
-      "beamDegrees": 110,
-      "innerDegrees": 44,
-      "rangeM": 4.5
-    },
-    {
-      "position": [
-        11.175,
-        3.637,
         11.258
-      ],
-      "direction": [
-        0,
-        -1,
-        0
-      ],
-      "lumens": 2400,
-      "kelvin": 6500,
-      "beamDegrees": 110,
-      "innerDegrees": 44,
-      "rangeM": 4.5
-    },
-    {
-      "position": [
-        12.975,
-        3.637,
-        27.808
-      ],
-      "direction": [
-        0,
-        -1,
-        0
-      ],
-      "lumens": 2400,
-      "kelvin": 6500,
-      "beamDegrees": 110,
-      "innerDegrees": 44,
-      "rangeM": 4.5
-    },
-    {
-      "position": [
-        12.975,
-        3.637,
-        25.958
-      ],
-      "direction": [
-        0,
-        -1,
-        0
-      ],
-      "lumens": 2400,
-      "kelvin": 6500,
-      "beamDegrees": 110,
-      "innerDegrees": 44,
-      "rangeM": 4.5
-    },
-    {
-      "position": [
-        12.975,
-        3.637,
-        24.108
       ],
       "direction": [
         0,
@@ -1407,8 +1152,7 @@
       "balcony-back",
       "balcony-left",
       "balcony-right"
-    ],
-    "exposureEV100": 12
+    ]
   },
   "variants": [
     {
@@ -1425,7 +1169,13 @@
       "skyShare": 0.01,
       "windowPullStops": 4,
       "nearestLamps": 0,
-      "glowShare": 0.9,
+      "glowShare": 0,
+      "outdoorExposureEV100": 12,
+      "skyTint": [
+        1,
+        1,
+        1
+      ],
       "lightmaps": {
         "files": [
           {
@@ -1446,8 +1196,8 @@
     },
     {
       "id": "lit",
-      "exposureEV100": 6.6,
-      "sunLux": 84889.89,
+      "exposureEV100": 5,
+      "sunLux": 0,
       "sunColour": [
         0.99,
         1,
@@ -1458,7 +1208,13 @@
       "skyShare": 0.01,
       "windowPullStops": 4,
       "nearestLamps": 16,
-      "glowShare": 1,
+      "glowShare": 0.3,
+      "outdoorExposureEV100": 4.5,
+      "skyTint": [
+        0.0001263,
+        0.0002105,
+        0.0004842
+      ],
       "lightmaps": {
         "files": [
           {
@@ -1471,8 +1227,8 @@
           }
         ],
         "log2": [
-          -2.958,
-          15.042
+          -8.793,
+          9.207
         ],
         "colourStops": 2
       }
