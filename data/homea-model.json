@@ -3,7 +3,7 @@
   "id": "homea",
   "tourId": "homea",
   "model": "media/homea/model/model.glb",
-  "modelBytes": 7709736,
+  "modelBytes": 7837912,
   "sky": "media/homea/model/sky.jpg",
   "skyLog2": [
     10.658,
@@ -1185,11 +1185,15 @@
           {
             "light": "media/homea/model/lightmap-day-1.webp",
             "colour": "media/homea/model/lightmap-day-1-colour.jpg"
+          },
+          {
+            "light": "media/homea/model/lightmap-day-2.webp",
+            "colour": "media/homea/model/lightmap-day-2-colour.jpg"
           }
         ],
         "log2": [
-          -2.958,
-          15.042
+          -2.962,
+          15.038
         ],
         "colourStops": 2
       }
@@ -1224,11 +1228,15 @@
           {
             "light": "media/homea/model/lightmap-lit-1.webp",
             "colour": "media/homea/model/lightmap-lit-1-colour.jpg"
+          },
+          {
+            "light": "media/homea/model/lightmap-lit-2.webp",
+            "colour": "media/homea/model/lightmap-lit-2-colour.jpg"
           }
         ],
         "log2": [
-          -8.793,
-          9.207
+          -8.795,
+          9.205
         ],
         "colourStops": 2
       }
