@@ -200,7 +200,8 @@
   ],
   "tours": [
     { "tourId": "homea", "name": "Home A, first floor" },
-    { "tourId": "pool", "name": "Pool deck" }
+    { "tourId": "pool", "name": "Pool deck" },
+    { "tourId": "clubhouse", "name": "Clubhouse" }
   ],
   "unitsFile": "data/tower-units.json",
   "enquiryFile": "data/tower-enquiry.json"

@@ -8,7 +8,7 @@
     { "id": "indoor-pool", "name": "Indoor pool", "floorId": "podium-floor-3", "spot": { "x": 0.22, "y": 0.78 } },
     { "id": "spa-and-sauna", "name": "Spa and sauna", "floorId": "podium-floor-3", "spot": { "x": 0.55, "y": 0.45 } },
     { "id": "fitness-and-yoga-deck", "name": "Fitness and yoga deck", "floorId": "podium-floor-4", "spot": { "x": 0.36, "y": 0.64 } },
-    { "id": "clubhouse", "name": "Clubhouse", "floorId": "podium-floor-5", "spot": { "x": 0.14, "y": 0.72 } },
+    { "id": "clubhouse", "name": "Clubhouse", "floorId": "podium-floor-5", "spot": { "x": 0.14, "y": 0.72 }, "tourId": "clubhouse", "view": "3d" },
     { "id": "playroom", "name": "Playroom", "floorId": "podium-floor-5", "spot": { "x": 0.42, "y": 0.44 } },
     { "id": "pool-deck", "name": "Pool deck", "floorId": "podium-floor-5", "spot": { "x": 0.76, "y": 0.42 }, "tourId": "pool" }
   ]
