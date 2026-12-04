@@ -145,5 +145,6 @@
       "outside-a"
     ]
   ],
-  "startPointId": "billiard-a"
+  "startPointId": "billiard-a",
+  "startHeadingDegrees": 262
 }
