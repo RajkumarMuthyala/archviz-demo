@@ -1,0 +1,149 @@
+{
+  "version": 3,
+  "id": "clubhouse",
+  "name": "Club house",
+  "modelOnly": true,
+  "viewer": {
+    "fovDegrees": 90,
+    "minFovDegrees": 40,
+    "maxFovDegrees": 110,
+    "maxPitchDegrees": 85,
+    "fadeMs": 400,
+    "eyeHeightM": 1.6
+  },
+  "plan": {
+    "image": "media/clubhouse/plan.jpg",
+    "widthM": 25,
+    "heightM": 20
+  },
+  "variants": [
+    {
+      "id": "day",
+      "name": "Daylight"
+    },
+    {
+      "id": "lit",
+      "name": "Lights on"
+    }
+  ],
+  "defaultVariantId": "lit",
+  "rooms": [
+    {
+      "id": "billiard",
+      "name": "Billiard room"
+    },
+    {
+      "id": "entrance",
+      "name": "Entrance"
+    },
+    {
+      "id": "walkway",
+      "name": "Walkway"
+    },
+    {
+      "id": "outside",
+      "name": "Outside the glass"
+    }
+  ],
+  "points": [
+    {
+      "id": "billiard-a",
+      "roomId": "billiard",
+      "xM": 21.2,
+      "yM": 4.7,
+      "panoramas": {},
+      "headingOffsetDegrees": 0
+    },
+    {
+      "id": "billiard-b",
+      "roomId": "billiard",
+      "xM": 14,
+      "yM": 8.2,
+      "panoramas": {},
+      "headingOffsetDegrees": 0
+    },
+    {
+      "id": "billiard-c",
+      "roomId": "billiard",
+      "xM": 8.8,
+      "yM": 5.2,
+      "panoramas": {},
+      "headingOffsetDegrees": 0
+    },
+    {
+      "id": "entrance-a",
+      "roomId": "entrance",
+      "xM": 6.6,
+      "yM": 2.9,
+      "panoramas": {},
+      "headingOffsetDegrees": 0
+    },
+    {
+      "id": "walkway-a",
+      "roomId": "walkway",
+      "xM": 4.6,
+      "yM": 8.5,
+      "panoramas": {},
+      "headingOffsetDegrees": 0
+    },
+    {
+      "id": "walkway-b",
+      "roomId": "walkway",
+      "xM": 7,
+      "yM": 11,
+      "panoramas": {},
+      "headingOffsetDegrees": 0
+    },
+    {
+      "id": "walkway-c",
+      "roomId": "walkway",
+      "xM": 18.5,
+      "yM": 11.4,
+      "panoramas": {},
+      "headingOffsetDegrees": 0
+    },
+    {
+      "id": "outside-a",
+      "roomId": "outside",
+      "xM": 10.5,
+      "yM": 2.3,
+      "panoramas": {},
+      "headingOffsetDegrees": 0
+    }
+  ],
+  "connections": [
+    [
+      "billiard-a",
+      "billiard-b"
+    ],
+    [
+      "billiard-b",
+      "billiard-c"
+    ],
+    [
+      "billiard-a",
+      "billiard-c"
+    ],
+    [
+      "billiard-c",
+      "entrance-a"
+    ],
+    [
+      "entrance-a",
+      "walkway-a"
+    ],
+    [
+      "walkway-a",
+      "walkway-b"
+    ],
+    [
+      "walkway-b",
+      "walkway-c"
+    ],
+    [
+      "entrance-a",
+      "outside-a"
+    ]
+  ],
+  "startPointId": "billiard-a"
+}

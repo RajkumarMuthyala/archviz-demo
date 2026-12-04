@@ -1,0 +1,140 @@
+{
+  "version": 1,
+  "id": "clubhouse",
+  "tourId": "clubhouse",
+  "model": "media/clubhouse/model/model.glb",
+  "modelBytes": 1792096,
+  "sky": "media/clubhouse/model/sky.jpg",
+  "skyLog2": [
+    10.658,
+    22.658
+  ],
+  "environment": "media/clubhouse/model/environment.hdr",
+  "indoorMask": "media/clubhouse/model/indoors.png",
+  "indoorLight": 3.1416,
+  "sunDirection": [
+    0.384,
+    -0.743,
+    -0.548
+  ],
+  "downlights": [],
+  "washers": [],
+  "garden": [],
+  "glows": [
+    {
+      "material": "Club_Diffuser",
+      "nits": 2200
+    },
+    {
+      "material": "HangingLampOval",
+      "nits": 550
+    },
+    {
+      "material": "Club_Strip",
+      "nits": 2500
+    },
+    {
+      "material": "Club_Shelf",
+      "nits": 1800
+    },
+    {
+      "material": "Club_Spot",
+      "nits": 9000
+    }
+  ],
+  "outdoors": {
+    "rooms": [
+      "outside"
+    ]
+  },
+  "variants": [
+    {
+      "id": "day",
+      "exposureEV100": 9.2,
+      "sunLux": 84890,
+      "sunColour": [
+        0.99,
+        1,
+        0.912
+      ],
+      "lampShare": 3,
+      "windowlessLampShare": 3,
+      "whiteBalance": 15,
+      "skyShare": 0.02,
+      "windowPullStops": 3,
+      "nearestLamps": 0,
+      "glowShare": 0.8,
+      "outdoorExposureEV100": 11.5,
+      "skyTint": [
+        1,
+        1,
+        1
+      ],
+      "lightmaps": {
+        "files": [
+          {
+            "light": "media/clubhouse/model/lightmap-day-0.webp",
+            "colour": "media/clubhouse/model/lightmap-day-0-colour.jpg"
+          },
+          {
+            "light": "media/clubhouse/model/lightmap-day-1.webp",
+            "colour": "media/clubhouse/model/lightmap-day-1-colour.jpg"
+          },
+          {
+            "light": "media/clubhouse/model/lightmap-day-2.webp",
+            "colour": "media/clubhouse/model/lightmap-day-2-colour.jpg"
+          }
+        ],
+        "log2": [
+          -3.138,
+          14.862
+        ],
+        "colourStops": 2
+      }
+    },
+    {
+      "id": "lit",
+      "exposureEV100": 5.6,
+      "sunLux": 0,
+      "sunColour": [
+        0.99,
+        1,
+        0.912
+      ],
+      "lampShare": 1,
+      "windowlessLampShare": 1,
+      "whiteBalance": 0,
+      "skyShare": 0.02,
+      "windowPullStops": 2,
+      "nearestLamps": 0,
+      "glowShare": 0.15,
+      "outdoorExposureEV100": 5.6,
+      "skyTint": [
+        0.0005053,
+        0.0008421,
+        0.001937
+      ],
+      "lightmaps": {
+        "files": [
+          {
+            "light": "media/clubhouse/model/lightmap-lit-0.webp",
+            "colour": "media/clubhouse/model/lightmap-lit-0-colour.jpg"
+          },
+          {
+            "light": "media/clubhouse/model/lightmap-lit-1.webp",
+            "colour": "media/clubhouse/model/lightmap-lit-1-colour.jpg"
+          },
+          {
+            "light": "media/clubhouse/model/lightmap-lit-2.webp",
+            "colour": "media/clubhouse/model/lightmap-lit-2-colour.jpg"
+          }
+        ],
+        "log2": [
+          -9.585,
+          8.415
+        ],
+        "colourStops": 2
+      }
+    }
+  ]
+}

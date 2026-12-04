@@ -1136,6 +1136,7 @@
     }
   ],
   "washers": [],
+  "garden": [],
   "glows": [
     {
       "material": "HangingLampRound",
@@ -1165,6 +1166,7 @@
         0.912
       ],
       "lampShare": 0,
+      "windowlessLampShare": 0,
       "whiteBalance": 20,
       "skyShare": 0.01,
       "windowPullStops": 4,
@@ -1208,6 +1210,7 @@
         0.912
       ],
       "lampShare": 1,
+      "windowlessLampShare": 1,
       "whiteBalance": 0,
       "skyShare": 0.01,
       "windowPullStops": 4,
