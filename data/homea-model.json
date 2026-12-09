@@ -3,7 +3,7 @@
   "id": "homea",
   "tourId": "homea",
   "model": "media/homea/model/model.glb",
-  "modelBytes": 7837912,
+  "modelBytes": 8063016,
   "sky": "media/homea/model/sky.jpg",
   "skyLog2": [
     10.658,
@@ -11,6 +11,7 @@
   ],
   "environment": "media/homea/model/environment.hdr",
   "indoorMask": "media/homea/model/indoors.png",
+  "indoorLight": 1,
   "sunDirection": [
     0.385,
     -0.742,
@@ -1136,7 +1137,376 @@
     }
   ],
   "washers": [],
-  "garden": [],
+  "garden": [
+    {
+      "lights": "plants",
+      "position": [
+        19.583,
+        0.598,
+        40.971
+      ],
+      "direction": [
+        0.171,
+        0.964,
+        0.204
+      ],
+      "candela": 369.62,
+      "kelvin": 3000,
+      "beamDegrees": 70
+    },
+    {
+      "lights": "plants",
+      "position": [
+        20.166,
+        0.598,
+        40.971
+      ],
+      "direction": [
+        -0.171,
+        0.964,
+        0.204
+      ],
+      "candela": 369.62,
+      "kelvin": 3000,
+      "beamDegrees": 70
+    },
+    {
+      "lights": "plants",
+      "position": [
+        19.875,
+        0.598,
+        41.772
+      ],
+      "direction": [
+        0,
+        0.964,
+        -0.266
+      ],
+      "candela": 369.62,
+      "kelvin": 3000,
+      "beamDegrees": 70
+    },
+    {
+      "lights": "plants",
+      "position": [
+        0.783,
+        0.598,
+        46.671
+      ],
+      "direction": [
+        0.171,
+        0.964,
+        0.204
+      ],
+      "candela": 369.62,
+      "kelvin": 3000,
+      "beamDegrees": 70
+    },
+    {
+      "lights": "plants",
+      "position": [
+        1.366,
+        0.598,
+        46.671
+      ],
+      "direction": [
+        -0.171,
+        0.964,
+        0.204
+      ],
+      "candela": 369.62,
+      "kelvin": 3000,
+      "beamDegrees": 70
+    },
+    {
+      "lights": "plants",
+      "position": [
+        1.075,
+        0.598,
+        47.472
+      ],
+      "direction": [
+        0,
+        0.964,
+        -0.266
+      ],
+      "candela": 369.62,
+      "kelvin": 3000,
+      "beamDegrees": 70
+    },
+    {
+      "lights": "plants",
+      "position": [
+        14.383,
+        0.598,
+        36.371
+      ],
+      "direction": [
+        0.171,
+        0.964,
+        0.204
+      ],
+      "candela": 369.62,
+      "kelvin": 3000,
+      "beamDegrees": 70
+    },
+    {
+      "lights": "plants",
+      "position": [
+        14.966,
+        0.598,
+        36.371
+      ],
+      "direction": [
+        -0.171,
+        0.964,
+        0.204
+      ],
+      "candela": 369.62,
+      "kelvin": 3000,
+      "beamDegrees": 70
+    },
+    {
+      "lights": "plants",
+      "position": [
+        14.675,
+        0.598,
+        37.172
+      ],
+      "direction": [
+        0,
+        0.964,
+        -0.266
+      ],
+      "candela": 369.62,
+      "kelvin": 3000,
+      "beamDegrees": 70
+    },
+    {
+      "lights": "plants",
+      "position": [
+        3.3,
+        0.591,
+        34.481
+      ],
+      "direction": [
+        0,
+        0.844,
+        0.537
+      ],
+      "candela": 95.493,
+      "kelvin": 3000,
+      "beamDegrees": 120
+    },
+    {
+      "lights": "plants",
+      "position": [
+        4.55,
+        0.591,
+        34.481
+      ],
+      "direction": [
+        0,
+        0.844,
+        0.537
+      ],
+      "candela": 95.493,
+      "kelvin": 3000,
+      "beamDegrees": 120
+    },
+    {
+      "lights": "plants",
+      "position": [
+        5.8,
+        0.591,
+        34.481
+      ],
+      "direction": [
+        0,
+        0.844,
+        0.537
+      ],
+      "candela": 95.493,
+      "kelvin": 3000,
+      "beamDegrees": 120
+    },
+    {
+      "lights": "plants",
+      "position": [
+        7.05,
+        0.591,
+        34.481
+      ],
+      "direction": [
+        0,
+        0.844,
+        0.537
+      ],
+      "candela": 95.493,
+      "kelvin": 3000,
+      "beamDegrees": 120
+    },
+    {
+      "lights": "plants",
+      "position": [
+        14.3,
+        0.591,
+        34.481
+      ],
+      "direction": [
+        0,
+        0.844,
+        0.537
+      ],
+      "candela": 95.493,
+      "kelvin": 3000,
+      "beamDegrees": 120
+    },
+    {
+      "lights": "plants",
+      "position": [
+        15.55,
+        0.591,
+        34.481
+      ],
+      "direction": [
+        0,
+        0.844,
+        0.537
+      ],
+      "candela": 95.493,
+      "kelvin": 3000,
+      "beamDegrees": 120
+    },
+    {
+      "lights": "plants",
+      "position": [
+        16.8,
+        0.591,
+        34.481
+      ],
+      "direction": [
+        0,
+        0.844,
+        0.537
+      ],
+      "candela": 95.493,
+      "kelvin": 3000,
+      "beamDegrees": 120
+    },
+    {
+      "lights": "plants",
+      "position": [
+        18.05,
+        0.591,
+        34.481
+      ],
+      "direction": [
+        0,
+        0.844,
+        0.537
+      ],
+      "candela": 95.493,
+      "kelvin": 3000,
+      "beamDegrees": 120
+    },
+    {
+      "lights": "plants",
+      "position": [
+        7.425,
+        0.081,
+        49.462
+      ],
+      "direction": [
+        0,
+        0.684,
+        0.73
+      ],
+      "candela": 41.578,
+      "kelvin": 3000,
+      "beamDegrees": 60
+    },
+    {
+      "lights": "plants",
+      "position": [
+        13.925,
+        0.081,
+        49.462
+      ],
+      "direction": [
+        0,
+        0.684,
+        0.73
+      ],
+      "candela": 41.578,
+      "kelvin": 3000,
+      "beamDegrees": 60
+    },
+    {
+      "lights": "pool",
+      "position": [
+        5.44,
+        -0.72,
+        43.168
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "candela": 1073.658,
+      "kelvin": 6500,
+      "beamDegrees": 150
+    },
+    {
+      "lights": "pool",
+      "position": [
+        8.93,
+        -0.72,
+        43.168
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "candela": 1073.658,
+      "kelvin": 6500,
+      "beamDegrees": 150
+    },
+    {
+      "lights": "pool",
+      "position": [
+        12.42,
+        -0.72,
+        43.168
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "candela": 1073.658,
+      "kelvin": 6500,
+      "beamDegrees": 150
+    },
+    {
+      "lights": "pool",
+      "position": [
+        15.91,
+        -0.72,
+        43.168
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "candela": 1073.658,
+      "kelvin": 6500,
+      "beamDegrees": 150
+    }
+  ],
   "glows": [
     {
       "material": "HangingLampRound",
@@ -1145,6 +1515,10 @@
     {
       "material": "HangingLampOval",
       "nits": 550
+    },
+    {
+      "material": "Garden_Lens",
+      "nits": 4000
     }
   ],
   "outdoors": {
@@ -1152,8 +1526,52 @@
       "balcony-front",
       "balcony-back",
       "balcony-left",
-      "balcony-right"
+      "balcony-right",
+      "pool",
+      "sun-loungers"
     ]
+  },
+  "extra": {
+    "rooms": [
+      {
+        "id": "pool",
+        "name": "Pool"
+      },
+      {
+        "id": "sun-loungers",
+        "name": "Sun loungers"
+      }
+    ],
+    "points": [
+      {
+        "id": "pool-a",
+        "roomId": "pool",
+        "xM": 7.5,
+        "yM": 41,
+        "facingDegrees": 140
+      },
+      {
+        "id": "sun-loungers-a",
+        "roomId": "sun-loungers",
+        "xM": 10.7,
+        "yM": 50.6,
+        "facingDegrees": 0
+      }
+    ],
+    "connections": [
+      [
+        "balcony-front-a",
+        "pool-a"
+      ],
+      [
+        "pool-a",
+        "sun-loungers-a"
+      ]
+    ],
+    "exposureEV100": {
+      "day": 13,
+      "lit": 4.5
+    }
   },
   "variants": [
     {
@@ -1166,7 +1584,7 @@
         0.912
       ],
       "lampShare": 0,
-      "windowlessLampShare": 0,
+      "windowlessLampShare": 3.5,
       "whiteBalance": 20,
       "skyShare": 0.01,
       "windowPullStops": 4,
@@ -1191,11 +1609,15 @@
           {
             "light": "media/homea/model/lightmap-day-2.webp",
             "colour": "media/homea/model/lightmap-day-2-colour.jpg"
+          },
+          {
+            "light": "media/homea/model/lightmap-day-3.webp",
+            "colour": "media/homea/model/lightmap-day-3-colour.jpg"
           }
         ],
         "log2": [
-          -2.962,
-          15.038
+          -2.921,
+          15.079
         ],
         "colourStops": 2
       }
@@ -1235,11 +1657,15 @@
           {
             "light": "media/homea/model/lightmap-lit-2.webp",
             "colour": "media/homea/model/lightmap-lit-2-colour.jpg"
+          },
+          {
+            "light": "media/homea/model/lightmap-lit-3.webp",
+            "colour": "media/homea/model/lightmap-lit-3-colour.jpg"
           }
         ],
         "log2": [
-          -8.795,
-          9.205
+          -8.543,
+          9.457
         ],
         "colourStops": 2
       }
