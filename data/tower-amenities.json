@@ -1,15 +1,27 @@
 {
   "version": 1,
   "buildingId": "tower",
-  "notice": "Floor contents here are placeholders, apart from the pool deck. The architect confirms which amenity sits on which floor.",
   "amenities": [
-    { "id": "entrance-lobby", "name": "Entrance lobby", "floorId": "podium-floor-1", "spot": { "x": 0.4, "y": 0.6 } },
-    { "id": "co-work-lounge", "name": "Co-work lounge", "floorId": "podium-floor-2", "spot": { "x": 0.4, "y": 0.6 } },
-    { "id": "indoor-pool", "name": "Indoor pool", "floorId": "podium-floor-3", "spot": { "x": 0.22, "y": 0.78 } },
-    { "id": "spa-and-sauna", "name": "Spa and sauna", "floorId": "podium-floor-3", "spot": { "x": 0.55, "y": 0.45 } },
-    { "id": "fitness-and-yoga-deck", "name": "Fitness and yoga deck", "floorId": "podium-floor-4", "spot": { "x": 0.36, "y": 0.64 } },
-    { "id": "clubhouse", "name": "Clubhouse", "floorId": "podium-floor-5", "spot": { "x": 0.14, "y": 0.72 }, "tourId": "clubhouse", "view": "3d" },
-    { "id": "playroom", "name": "Playroom", "floorId": "podium-floor-5", "spot": { "x": 0.42, "y": 0.44 } },
-    { "id": "pool-deck", "name": "Pool deck", "floorId": "podium-floor-5", "spot": { "x": 0.76, "y": 0.42 }, "tourId": "pool" }
+    { "id": "entrance-foyer", "name": "Entrance foyer", "floorId": "podium-floor-1", "spot": { "x": 0.2, "y": 0.76 } },
+    { "id": "entrance-lobby", "name": "Entrance lobby", "floorId": "podium-floor-1", "spot": { "x": 0.2, "y": 0.5 } },
+    { "id": "atrium", "name": "Atrium", "floorId": "podium-floor-1", "spot": { "x": 0.8, "y": 0.76 } },
+    { "id": "game-room-1", "name": "Game room 1", "floorId": "podium-floor-2", "spot": { "x": 0.2, "y": 0.76 }, "tourId": "clubhouse", "view": "3d" },
+    { "id": "kids-play-area", "name": "Kids play area", "floorId": "podium-floor-2", "spot": { "x": 0.2, "y": 0.5 } },
+    { "id": "game-room-2", "name": "Game room 2", "floorId": "podium-floor-2", "spot": { "x": 0.5, "y": 0.76 } },
+    { "id": "seating-lounge", "name": "Seating lounge", "floorId": "podium-floor-2", "spot": { "x": 0.5, "y": 0.5 } },
+    { "id": "reception", "name": "Reception", "floorId": "podium-floor-2", "spot": { "x": 0.8, "y": 0.76 } },
+    { "id": "swimming-pool", "name": "Swimming pool", "floorId": "podium-floor-2", "spot": { "x": 0.8, "y": 0.5 }, "tourId": "pool" },
+    { "id": "salon", "name": "Salon", "floorId": "podium-floor-3", "spot": { "x": 0.2, "y": 0.76 } },
+    { "id": "yoga-hall", "name": "Yoga hall", "floorId": "podium-floor-3", "spot": { "x": 0.2, "y": 0.5 } },
+    { "id": "dance-studio", "name": "Dance studio", "floorId": "podium-floor-3", "spot": { "x": 0.5, "y": 0.76 } },
+    { "id": "gym", "name": "Gym", "floorId": "podium-floor-3", "spot": { "x": 0.5, "y": 0.5 } },
+    { "id": "open-juice-bar", "name": "Open juice bar", "floorId": "podium-floor-3", "spot": { "x": 0.8, "y": 0.76 } },
+    { "id": "walking-track", "name": "Walking track", "floorId": "podium-floor-3", "spot": { "x": 0.8, "y": 0.5 } },
+    { "id": "banquet-hall", "name": "Banquet hall", "floorId": "podium-floor-4", "spot": { "x": 0.2, "y": 0.76 } },
+    { "id": "private-dining-hall-1", "name": "Private dining hall 1", "floorId": "podium-floor-4", "spot": { "x": 0.2, "y": 0.5 } },
+    { "id": "open-bar", "name": "Open bar", "floorId": "podium-floor-4", "spot": { "x": 0.5, "y": 0.76 } },
+    { "id": "home-theatre", "name": "Home theatre", "floorId": "podium-floor-4", "spot": { "x": 0.5, "y": 0.5 } },
+    { "id": "private-dining-hall-2", "name": "Private dining hall 2", "floorId": "podium-floor-4", "spot": { "x": 0.8, "y": 0.76 } },
+    { "id": "main-dining-hall", "name": "Main dining hall", "floorId": "podium-floor-4", "spot": { "x": 0.8, "y": 0.5 } }
   ]
 }
