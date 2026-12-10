@@ -201,7 +201,10 @@
   "tours": [
     { "tourId": "homea", "name": "Home A, first floor" },
     { "tourId": "pool", "name": "Pool deck" },
-    { "tourId": "clubhouse", "name": "Clubhouse" }
+    { "tourId": "clubhouse", "name": "Clubhouse" },
+    { "tourId": "flat-east", "name": "East facing flat" },
+    { "tourId": "flat-south", "name": "South facing flat" },
+    { "tourId": "flat-west", "name": "West facing flat" }
   ],
   "unitsFile": "data/tower-units.json",
   "enquiryFile": "data/tower-enquiry.json"

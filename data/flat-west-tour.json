@@ -1,0 +1,346 @@
+{
+  "version": 3,
+  "id": "flat-west",
+  "name": "West facing flat",
+  "modelOnly": true,
+  "viewer": {
+    "fovDegrees": 90,
+    "minFovDegrees": 40,
+    "maxFovDegrees": 110,
+    "maxPitchDegrees": 85,
+    "fadeMs": 400,
+    "eyeHeightM": 1.6
+  },
+  "plan": {
+    "image": "media/flat-west/plan.jpg",
+    "widthM": 27.11,
+    "heightM": 35.524
+  },
+  "variants": [
+    {
+      "id": "day",
+      "name": "Daylight"
+    },
+    {
+      "id": "lit",
+      "name": "Lights on"
+    }
+  ],
+  "defaultVariantId": "day",
+  "rooms": [
+    {
+      "id": "hall",
+      "name": "Hall"
+    },
+    {
+      "id": "room01",
+      "name": "Room 1"
+    },
+    {
+      "id": "room02",
+      "name": "Room 2"
+    },
+    {
+      "id": "room03",
+      "name": "Room 3"
+    },
+    {
+      "id": "room04",
+      "name": "Room 4"
+    },
+    {
+      "id": "room05",
+      "name": "Room 5"
+    },
+    {
+      "id": "room07",
+      "name": "Room 7"
+    },
+    {
+      "id": "room08",
+      "name": "Room 8"
+    },
+    {
+      "id": "room09",
+      "name": "Room 9"
+    },
+    {
+      "id": "room10",
+      "name": "Room 10"
+    },
+    {
+      "id": "room11",
+      "name": "Room 11"
+    },
+    {
+      "id": "room12",
+      "name": "Room 12"
+    },
+    {
+      "id": "room13",
+      "name": "Room 13"
+    },
+    {
+      "id": "room14",
+      "name": "Room 14"
+    },
+    {
+      "id": "room15",
+      "name": "Room 15"
+    },
+    {
+      "id": "room16",
+      "name": "Room 16"
+    },
+    {
+      "id": "room17",
+      "name": "Room 17"
+    },
+    {
+      "id": "balcony-1",
+      "name": "Balcony 1"
+    }
+  ],
+  "points": [
+    {
+      "id": "hall-a",
+      "roomId": "hall",
+      "xM": 14.225,
+      "yM": 20.039,
+      "panoramas": {},
+      "headingOffsetDegrees": 0
+    },
+    {
+      "id": "hall-b",
+      "roomId": "hall",
+      "xM": 8.225,
+      "yM": 11.239,
+      "panoramas": {},
+      "headingOffsetDegrees": 0
+    },
+    {
+      "id": "hall-c",
+      "roomId": "hall",
+      "xM": 8.225,
+      "yM": 28.639,
+      "panoramas": {},
+      "headingOffsetDegrees": 0
+    },
+    {
+      "id": "room01-a",
+      "roomId": "room01",
+      "xM": 21.025,
+      "yM": 9.039,
+      "panoramas": {},
+      "headingOffsetDegrees": 0
+    },
+    {
+      "id": "room02-a",
+      "roomId": "room02",
+      "xM": 15.225,
+      "yM": 8.639,
+      "panoramas": {},
+      "headingOffsetDegrees": 0
+    },
+    {
+      "id": "room03-a",
+      "roomId": "room03",
+      "xM": 21.225,
+      "yM": 27.239,
+      "panoramas": {},
+      "headingOffsetDegrees": 0
+    },
+    {
+      "id": "room04-a",
+      "roomId": "room04",
+      "xM": 21.225,
+      "yM": 20.839,
+      "panoramas": {},
+      "headingOffsetDegrees": 0
+    },
+    {
+      "id": "room05-a",
+      "roomId": "room05",
+      "xM": 9.825,
+      "yM": 18.839,
+      "panoramas": {},
+      "headingOffsetDegrees": 0
+    },
+    {
+      "id": "room07-a",
+      "roomId": "room07",
+      "xM": 22.825,
+      "yM": 13.039,
+      "panoramas": {},
+      "headingOffsetDegrees": 0
+    },
+    {
+      "id": "room08-a",
+      "roomId": "room08",
+      "xM": 21.825,
+      "yM": 24.039,
+      "panoramas": {},
+      "headingOffsetDegrees": 0
+    },
+    {
+      "id": "room09-a",
+      "roomId": "room09",
+      "xM": 9.025,
+      "yM": 9.039,
+      "panoramas": {},
+      "headingOffsetDegrees": 0
+    },
+    {
+      "id": "room10-a",
+      "roomId": "room10",
+      "xM": 9.625,
+      "yM": 15.639,
+      "panoramas": {},
+      "headingOffsetDegrees": 0
+    },
+    {
+      "id": "room11-a",
+      "roomId": "room11",
+      "xM": 9.025,
+      "yM": 22.239,
+      "panoramas": {},
+      "headingOffsetDegrees": 0
+    },
+    {
+      "id": "room12-a",
+      "roomId": "room12",
+      "xM": 20.025,
+      "yM": 14.239,
+      "panoramas": {},
+      "headingOffsetDegrees": 0
+    },
+    {
+      "id": "room13-a",
+      "roomId": "room13",
+      "xM": 3.825,
+      "yM": 19.639,
+      "panoramas": {},
+      "headingOffsetDegrees": 0
+    },
+    {
+      "id": "room14-a",
+      "roomId": "room14",
+      "xM": 12.425,
+      "yM": 7.239,
+      "panoramas": {},
+      "headingOffsetDegrees": 0
+    },
+    {
+      "id": "room15-a",
+      "roomId": "room15",
+      "xM": 9.025,
+      "yM": 6.839,
+      "panoramas": {},
+      "headingOffsetDegrees": 0
+    },
+    {
+      "id": "room16-a",
+      "roomId": "room16",
+      "xM": 1.225,
+      "yM": 19.639,
+      "panoramas": {},
+      "headingOffsetDegrees": 0
+    },
+    {
+      "id": "room17-a",
+      "roomId": "room17",
+      "xM": 13.025,
+      "yM": 15.839,
+      "panoramas": {},
+      "headingOffsetDegrees": 0
+    },
+    {
+      "id": "balcony-1-a",
+      "roomId": "balcony-1",
+      "xM": 7.125,
+      "yM": 18.339,
+      "panoramas": {},
+      "headingOffsetDegrees": 0
+    }
+  ],
+  "connections": [
+    [
+      "balcony-1-a",
+      "hall-a"
+    ],
+    [
+      "balcony-1-a",
+      "room05-a"
+    ],
+    [
+      "balcony-1-a",
+      "room13-a"
+    ],
+    [
+      "hall-b",
+      "room09-a"
+    ],
+    [
+      "hall-b",
+      "room10-a"
+    ],
+    [
+      "hall-c",
+      "room11-a"
+    ],
+    [
+      "room01-a",
+      "room02-a"
+    ],
+    [
+      "room01-a",
+      "room12-a"
+    ],
+    [
+      "room02-a",
+      "room14-a"
+    ],
+    [
+      "room03-a",
+      "room08-a"
+    ],
+    [
+      "room04-a",
+      "room08-a"
+    ],
+    [
+      "room04-a",
+      "room12-a"
+    ],
+    [
+      "room05-a",
+      "room10-a"
+    ],
+    [
+      "room05-a",
+      "room11-a"
+    ],
+    [
+      "room07-a",
+      "room12-a"
+    ],
+    [
+      "room09-a",
+      "room15-a"
+    ],
+    [
+      "room10-a",
+      "room17-a"
+    ],
+    [
+      "room13-a",
+      "room16-a"
+    ],
+    [
+      "room14-a",
+      "room15-a"
+    ]
+  ],
+  "startPointId": "hall-a",
+  "startHeadingDegrees": 0
+}

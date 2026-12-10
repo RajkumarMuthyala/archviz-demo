@@ -1,0 +1,469 @@
+{
+  "version": 1,
+  "id": "flat-east",
+  "tourId": "flat-east",
+  "model": "media/flat-east/model/model.glb",
+  "modelBytes": 22412384,
+  "sky": "media/flat-east/model/sky.jpg",
+  "skyLog2": [
+    10.658,
+    22.658
+  ],
+  "environment": "media/flat-east/model/environment.hdr",
+  "indoorMask": "media/flat-east/model/indoors.png",
+  "indoorLight": 1,
+  "sunDirection": [
+    0.461,
+    -0.643,
+    0.612
+  ],
+  "water": {
+    "min": [
+      3.427,
+      -0.22,
+      43.593
+    ],
+    "max": [
+      17.387,
+      -0.02,
+      49.553
+    ]
+  },
+  "downlights": [],
+  "washers": [],
+  "garden": [
+    {
+      "lights": "plants",
+      "position": [
+        19.315,
+        0.598,
+        41.426
+      ],
+      "direction": [
+        0.171,
+        0.964,
+        0.204
+      ],
+      "candela": 369.62,
+      "kelvin": 3000,
+      "beamDegrees": 70
+    },
+    {
+      "lights": "plants",
+      "position": [
+        19.898,
+        0.598,
+        41.426
+      ],
+      "direction": [
+        -0.171,
+        0.964,
+        0.204
+      ],
+      "candela": 369.62,
+      "kelvin": 3000,
+      "beamDegrees": 70
+    },
+    {
+      "lights": "plants",
+      "position": [
+        19.607,
+        0.598,
+        42.227
+      ],
+      "direction": [
+        0,
+        0.964,
+        -0.266
+      ],
+      "candela": 369.62,
+      "kelvin": 3000,
+      "beamDegrees": 70
+    },
+    {
+      "lights": "plants",
+      "position": [
+        0.515,
+        0.598,
+        47.126
+      ],
+      "direction": [
+        0.171,
+        0.964,
+        0.204
+      ],
+      "candela": 369.62,
+      "kelvin": 3000,
+      "beamDegrees": 70
+    },
+    {
+      "lights": "plants",
+      "position": [
+        1.098,
+        0.598,
+        47.126
+      ],
+      "direction": [
+        -0.171,
+        0.964,
+        0.204
+      ],
+      "candela": 369.62,
+      "kelvin": 3000,
+      "beamDegrees": 70
+    },
+    {
+      "lights": "plants",
+      "position": [
+        0.807,
+        0.598,
+        47.927
+      ],
+      "direction": [
+        0,
+        0.964,
+        -0.266
+      ],
+      "candela": 369.62,
+      "kelvin": 3000,
+      "beamDegrees": 70
+    },
+    {
+      "lights": "plants",
+      "position": [
+        14.115,
+        0.598,
+        36.826
+      ],
+      "direction": [
+        0.171,
+        0.964,
+        0.204
+      ],
+      "candela": 369.62,
+      "kelvin": 3000,
+      "beamDegrees": 70
+    },
+    {
+      "lights": "plants",
+      "position": [
+        14.698,
+        0.598,
+        36.826
+      ],
+      "direction": [
+        -0.171,
+        0.964,
+        0.204
+      ],
+      "candela": 369.62,
+      "kelvin": 3000,
+      "beamDegrees": 70
+    },
+    {
+      "lights": "plants",
+      "position": [
+        14.407,
+        0.598,
+        37.627
+      ],
+      "direction": [
+        0,
+        0.964,
+        -0.266
+      ],
+      "candela": 369.62,
+      "kelvin": 3000,
+      "beamDegrees": 70
+    },
+    {
+      "lights": "plants",
+      "position": [
+        3.032,
+        0.591,
+        34.936
+      ],
+      "direction": [
+        0,
+        0.844,
+        0.537
+      ],
+      "candela": 95.493,
+      "kelvin": 3000,
+      "beamDegrees": 120
+    },
+    {
+      "lights": "plants",
+      "position": [
+        4.282,
+        0.591,
+        34.936
+      ],
+      "direction": [
+        0,
+        0.844,
+        0.537
+      ],
+      "candela": 95.493,
+      "kelvin": 3000,
+      "beamDegrees": 120
+    },
+    {
+      "lights": "plants",
+      "position": [
+        5.532,
+        0.591,
+        34.936
+      ],
+      "direction": [
+        0,
+        0.844,
+        0.537
+      ],
+      "candela": 95.493,
+      "kelvin": 3000,
+      "beamDegrees": 120
+    },
+    {
+      "lights": "plants",
+      "position": [
+        6.782,
+        0.591,
+        34.936
+      ],
+      "direction": [
+        0,
+        0.844,
+        0.537
+      ],
+      "candela": 95.493,
+      "kelvin": 3000,
+      "beamDegrees": 120
+    },
+    {
+      "lights": "plants",
+      "position": [
+        14.032,
+        0.591,
+        34.936
+      ],
+      "direction": [
+        0,
+        0.844,
+        0.537
+      ],
+      "candela": 95.493,
+      "kelvin": 3000,
+      "beamDegrees": 120
+    },
+    {
+      "lights": "plants",
+      "position": [
+        15.282,
+        0.591,
+        34.936
+      ],
+      "direction": [
+        0,
+        0.844,
+        0.537
+      ],
+      "candela": 95.493,
+      "kelvin": 3000,
+      "beamDegrees": 120
+    },
+    {
+      "lights": "plants",
+      "position": [
+        16.532,
+        0.591,
+        34.936
+      ],
+      "direction": [
+        0,
+        0.844,
+        0.537
+      ],
+      "candela": 95.493,
+      "kelvin": 3000,
+      "beamDegrees": 120
+    },
+    {
+      "lights": "plants",
+      "position": [
+        17.782,
+        0.591,
+        34.936
+      ],
+      "direction": [
+        0,
+        0.844,
+        0.537
+      ],
+      "candela": 95.493,
+      "kelvin": 3000,
+      "beamDegrees": 120
+    },
+    {
+      "lights": "plants",
+      "position": [
+        7.157,
+        0.081,
+        49.917
+      ],
+      "direction": [
+        0,
+        0.684,
+        0.73
+      ],
+      "candela": 41.578,
+      "kelvin": 3000,
+      "beamDegrees": 60
+    },
+    {
+      "lights": "plants",
+      "position": [
+        13.657,
+        0.081,
+        49.917
+      ],
+      "direction": [
+        0,
+        0.684,
+        0.73
+      ],
+      "candela": 41.578,
+      "kelvin": 3000,
+      "beamDegrees": 60
+    },
+    {
+      "lights": "pool",
+      "position": [
+        5.172,
+        -0.72,
+        43.623
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "candela": 1073.658,
+      "kelvin": 6500,
+      "beamDegrees": 150
+    },
+    {
+      "lights": "pool",
+      "position": [
+        8.662,
+        -0.72,
+        43.623
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "candela": 1073.658,
+      "kelvin": 6500,
+      "beamDegrees": 150
+    },
+    {
+      "lights": "pool",
+      "position": [
+        12.152,
+        -0.72,
+        43.623
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "candela": 1073.658,
+      "kelvin": 6500,
+      "beamDegrees": 150
+    },
+    {
+      "lights": "pool",
+      "position": [
+        15.642,
+        -0.72,
+        43.623
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "candela": 1073.658,
+      "kelvin": 6500,
+      "beamDegrees": 150
+    }
+  ],
+  "glows": [
+    {
+      "material": "Chandelier1",
+      "nits": 4080.896
+    },
+    {
+      "material": "Monitor_screen_mat",
+      "nits": 150
+    },
+    {
+      "material": "YealinkCP700Material",
+      "nits": 40
+    },
+    {
+      "material": "OfficeLamp_Diffuser",
+      "nits": 880.7734
+    }
+  ],
+  "outdoors": {
+    "rooms": [
+      "balcony-1"
+    ]
+  },
+  "variants": [
+    {
+      "id": "day",
+      "exposureEV100": 7.9,
+      "sunLux": 84889.89,
+      "sunColour": [
+        0.99,
+        1,
+        0.912
+      ],
+      "lampShare": 0,
+      "windowlessLampShare": 3.5,
+      "whiteBalance": 0,
+      "skyShare": 0.01,
+      "windowPullStops": 4,
+      "nearestLamps": 0,
+      "glowShare": 0,
+      "outdoorExposureEV100": 12,
+      "skyTint": [
+        1,
+        1,
+        1
+      ],
+      "lightmaps": {
+        "files": [
+          {
+            "light": "media/flat-east/model/lightmap-day-0.webp",
+            "colour": "media/flat-east/model/lightmap-day-0-colour.jpg"
+          },
+          {
+            "light": "media/flat-east/model/lightmap-day-1.webp",
+            "colour": "media/flat-east/model/lightmap-day-1-colour.jpg"
+          }
+        ],
+        "log2": [
+          -3.069,
+          14.931
+        ],
+        "colourStops": 2
+      }
+    }
+  ]
+}
