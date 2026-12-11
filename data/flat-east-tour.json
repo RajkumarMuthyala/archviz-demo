@@ -55,6 +55,22 @@
     {
       "id": "room08",
       "name": "Room 8"
+    },
+    {
+      "id": "balcony-1",
+      "name": "Balcony 1"
+    },
+    {
+      "id": "balcony-2",
+      "name": "Balcony 2"
+    },
+    {
+      "id": "balcony-3",
+      "name": "Balcony 3"
+    },
+    {
+      "id": "balcony-4",
+      "name": "Balcony 4"
     }
   ],
   "points": [
@@ -137,16 +153,64 @@
       "yM": 12.499,
       "panoramas": {},
       "headingOffsetDegrees": 0
+    },
+    {
+      "id": "balcony-1-a",
+      "roomId": "balcony-1",
+      "xM": 20.225,
+      "yM": 18.599,
+      "panoramas": {},
+      "headingOffsetDegrees": 0
+    },
+    {
+      "id": "balcony-2-a",
+      "roomId": "balcony-2",
+      "xM": 10.06,
+      "yM": 3.564,
+      "panoramas": {},
+      "headingOffsetDegrees": 0
+    },
+    {
+      "id": "balcony-3-a",
+      "roomId": "balcony-3",
+      "xM": 10.06,
+      "yM": 31.964,
+      "panoramas": {},
+      "headingOffsetDegrees": 0
+    },
+    {
+      "id": "balcony-4-a",
+      "roomId": "balcony-4",
+      "xM": 3.16,
+      "yM": 16.864,
+      "panoramas": {},
+      "headingOffsetDegrees": 0
     }
   ],
   "connections": [
     [
-      "hall-a",
+      "balcony-1-a",
+      "room04-a"
+    ],
+    [
+      "balcony-2-a",
+      "room03-a"
+    ],
+    [
+      "balcony-3-a",
       "hall-d"
     ],
     [
-      "hall-a",
+      "balcony-4-a",
+      "hall-b"
+    ],
+    [
+      "balcony-4-a",
       "room02-a"
+    ],
+    [
+      "hall-a",
+      "hall-d"
     ],
     [
       "hall-b",

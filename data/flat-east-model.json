@@ -464,7 +464,12 @@
     }
   ],
   "outdoors": {
-    "rooms": []
+    "rooms": [
+      "balcony-1",
+      "balcony-2",
+      "balcony-3",
+      "balcony-4"
+    ]
   },
   "variants": [
     {
