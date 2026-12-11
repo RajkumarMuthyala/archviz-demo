@@ -9,8 +9,8 @@
   ],
   "layouts": [
     { "id": "east-flat", "name": "East facing flat", "bedrooms": 3, "bathrooms": 3, "planImage": "media/flat-east/plan.jpg", "tourId": "flat-east" },
-    { "id": "south-flat", "name": "South facing flat", "bedrooms": 3, "bathrooms": 3, "planImage": "media/flat-south/plan.jpg", "tourId": "flat-south" },
-    { "id": "west-flat", "name": "West facing flat", "bedrooms": 3, "bathrooms": 3, "planImage": "media/flat-west/plan.jpg", "tourId": "flat-west" }
+    { "id": "south-flat", "name": "South facing flat", "bedrooms": 3, "bathrooms": 3, "planImage": "media/flat-south/plan.jpg" },
+    { "id": "west-flat", "name": "West facing flat", "bedrooms": 3, "bathrooms": 3, "planImage": "media/flat-west/plan.jpg" }
   ],
   "units": [
     { "id": "t1-13a", "name": "13A", "floorId": "t1-floor-13", "layoutId": "east-flat", "facing": "east", "sizeSqft": 930, "price": 33900000, "status": "available", "featureIds": ["balcony"] },

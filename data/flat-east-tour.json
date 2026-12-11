@@ -20,6 +20,10 @@
     {
       "id": "day",
       "name": "Daylight"
+    },
+    {
+      "id": "night",
+      "name": "Night"
     }
   ],
   "defaultVariantId": "day",
@@ -49,56 +53,16 @@
       "name": "Room 6"
     },
     {
-      "id": "room07",
-      "name": "Room 7"
-    },
-    {
       "id": "room08",
       "name": "Room 8"
-    },
-    {
-      "id": "room09",
-      "name": "Room 9"
-    },
-    {
-      "id": "room10",
-      "name": "Room 10"
-    },
-    {
-      "id": "room11",
-      "name": "Room 11"
-    },
-    {
-      "id": "room12",
-      "name": "Room 12"
-    },
-    {
-      "id": "room13",
-      "name": "Room 13"
-    },
-    {
-      "id": "room14",
-      "name": "Room 14"
-    },
-    {
-      "id": "room15",
-      "name": "Room 15"
-    },
-    {
-      "id": "room16",
-      "name": "Room 16"
-    },
-    {
-      "id": "balcony-1",
-      "name": "Balcony 1"
     }
   ],
   "points": [
     {
       "id": "hall-a",
       "roomId": "hall",
-      "xM": 10.825,
-      "yM": 20.699,
+      "xM": 11.25,
+      "yM": 16.764,
       "panoramas": {},
       "headingOffsetDegrees": 0
     },
@@ -113,8 +77,16 @@
     {
       "id": "hall-c",
       "roomId": "hall",
-      "xM": 19.225,
-      "yM": 28.699,
+      "xM": 18.96,
+      "yM": 24.964,
+      "panoramas": {},
+      "headingOffsetDegrees": 0
+    },
+    {
+      "id": "hall-d",
+      "roomId": "hall",
+      "xM": 14.76,
+      "yM": 24.964,
       "panoramas": {},
       "headingOffsetDegrees": 0
     },
@@ -159,121 +131,33 @@
       "headingOffsetDegrees": 0
     },
     {
-      "id": "room07-a",
-      "roomId": "room07",
-      "xM": 6.025,
-      "yM": 20.499,
-      "panoramas": {},
-      "headingOffsetDegrees": 0
-    },
-    {
       "id": "room08-a",
       "roomId": "room08",
       "xM": 18.625,
       "yM": 12.499,
       "panoramas": {},
       "headingOffsetDegrees": 0
-    },
-    {
-      "id": "room09-a",
-      "roomId": "room09",
-      "xM": 5.025,
-      "yM": 7.499,
-      "panoramas": {},
-      "headingOffsetDegrees": 0
-    },
-    {
-      "id": "room10-a",
-      "roomId": "room10",
-      "xM": 17.625,
-      "yM": 15.699,
-      "panoramas": {},
-      "headingOffsetDegrees": 0
-    },
-    {
-      "id": "room11-a",
-      "roomId": "room11",
-      "xM": 15.425,
-      "yM": 13.499,
-      "panoramas": {},
-      "headingOffsetDegrees": 0
-    },
-    {
-      "id": "room12-a",
-      "roomId": "room12",
-      "xM": 23.425,
-      "yM": 19.699,
-      "panoramas": {},
-      "headingOffsetDegrees": 0
-    },
-    {
-      "id": "room13-a",
-      "roomId": "room13",
-      "xM": 5.225,
-      "yM": 13.899,
-      "panoramas": {},
-      "headingOffsetDegrees": 0
-    },
-    {
-      "id": "room14-a",
-      "roomId": "room14",
-      "xM": 7.825,
-      "yM": 7.499,
-      "panoramas": {},
-      "headingOffsetDegrees": 0
-    },
-    {
-      "id": "room15-a",
-      "roomId": "room15",
-      "xM": 25.825,
-      "yM": 19.699,
-      "panoramas": {},
-      "headingOffsetDegrees": 0
-    },
-    {
-      "id": "room16-a",
-      "roomId": "room16",
-      "xM": 14.225,
-      "yM": 15.699,
-      "panoramas": {},
-      "headingOffsetDegrees": 0
-    },
-    {
-      "id": "balcony-1-a",
-      "roomId": "balcony-1",
-      "xM": 20.225,
-      "yM": 18.599,
-      "panoramas": {},
-      "headingOffsetDegrees": 0
     }
   ],
   "connections": [
     [
-      "balcony-1-a",
-      "room04-a"
-    ],
-    [
-      "balcony-1-a",
-      "room12-a"
+      "hall-a",
+      "hall-d"
     ],
     [
       "hall-a",
-      "room04-a"
-    ],
-    [
-      "hall-a",
-      "room07-a"
+      "room02-a"
     ],
     [
       "hall-b",
-      "room09-a"
-    ],
-    [
-      "hall-b",
-      "room13-a"
+      "room03-a"
     ],
     [
       "hall-c",
+      "hall-d"
+    ],
+    [
+      "hall-d",
       "room06-a"
     ],
     [
@@ -285,40 +169,12 @@
       "room08-a"
     ],
     [
-      "room02-a",
-      "room07-a"
-    ],
-    [
-      "room03-a",
-      "room14-a"
-    ],
-    [
       "room04-a",
       "room06-a"
     ],
     [
       "room04-a",
-      "room10-a"
-    ],
-    [
-      "room08-a",
-      "room11-a"
-    ],
-    [
-      "room09-a",
-      "room14-a"
-    ],
-    [
-      "room10-a",
-      "room11-a"
-    ],
-    [
-      "room11-a",
-      "room16-a"
-    ],
-    [
-      "room12-a",
-      "room15-a"
+      "room08-a"
     ]
   ],
   "startPointId": "hall-a",
