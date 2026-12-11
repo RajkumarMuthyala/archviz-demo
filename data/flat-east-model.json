@@ -827,6 +827,7 @@
     {
       "id": "night",
       "exposureEV100": 4.5,
+      "bloom": false,
       "sunLux": 0,
       "sunColour": [
         0.99,
