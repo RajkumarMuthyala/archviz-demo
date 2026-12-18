@@ -30,7 +30,7 @@
   ],
   "model": {
     "file": "media/tower/palazzo/model.glb",
-    "bytes": 3054640,
+    "bytes": 3056712,
     "sunDirection": [
       -0.5265,
       -0.5736,
@@ -105,9 +105,9 @@
       },
       "curve": 2.4,
       "most": {
-        "day": 29.8438,
+        "day": 29.9375,
         "lamps": 10.0,
-        "rooms": 5.9648
+        "rooms": 5.9414
       },
       "rooms": {
         "picture": "media/tower/palazzo/rooms.webp",
@@ -124,15 +124,19 @@
         "picture": "media/tower/palazzo/plaza.webp",
         "size": 200,
         "most": [
-          6.5061,
+          6.4922,
           0.0055
         ]
       }
     },
     "openFloor": {
+      "noFlat": {
+        "facing": "south",
+        "fromFloorId": "t1-floor-51"
+      },
       "file": "media/tower/palazzo/floor.glb",
       "picture": "media/tower/palazzo/floor.webp",
-      "most": 1.3184,
+      "most": 1.3926,
       "size": [
         76.1,
         2.6,
@@ -267,11 +271,7 @@
           -18.4,
           -16.5
         ]
-      ],
-      "noFlat": {
-        "facing": "south",
-        "fromFloorId": "t1-floor-51"
-      }
+      ]
     },
     "openPodium": {
       "file": "media/tower/palazzo/podium.glb",
