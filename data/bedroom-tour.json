@@ -36,16 +36,32 @@
     {
       "id": "bedroom-a",
       "roomId": "bedroom",
-      "xM": 1.87,
-      "yM": 2.1,
+      "xM": 1.22,
+      "yM": 1.4,
       "panoramas": {
         "day": "media/bedroom/day/bedroom-a.jpg",
         "night": "media/bedroom/night/bedroom-a.jpg"
       },
       "headingOffsetDegrees": 180
+    },
+    {
+      "id": "bedroom-b",
+      "roomId": "bedroom",
+      "xM": 1.87,
+      "yM": 2.1,
+      "panoramas": {
+        "day": "media/bedroom/day/bedroom-b.jpg",
+        "night": "media/bedroom/night/bedroom-b.jpg"
+      },
+      "headingOffsetDegrees": 180
     }
   ],
-  "connections": [],
+  "connections": [
+    [
+      "bedroom-a",
+      "bedroom-b"
+    ]
+  ],
   "startPointId": "bedroom-a",
   "startHeadingDegrees": 128
 }

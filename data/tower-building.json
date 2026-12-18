@@ -30,7 +30,7 @@
   ],
   "model": {
     "file": "media/tower/palazzo/model.glb",
-    "bytes": 3256600,
+    "bytes": 3054640,
     "sunDirection": [
       -0.5265,
       -0.5736,
@@ -270,7 +270,7 @@
       ],
       "noFlat": {
         "facing": "south",
-        "fromFloorId": "t1-floor-52"
+        "fromFloorId": "t1-floor-51"
       }
     },
     "openPodium": {
@@ -671,11 +671,6 @@
       "id": "t1-floor-54",
       "name": "Floor 54",
       "towerId": "1"
-    },
-    {
-      "id": "t1-floor-55",
-      "name": "Floor 55",
-      "towerId": "1"
     }
   ],
   "tours": [
@@ -698,6 +693,10 @@
     {
       "tourId": "bedroom",
       "name": "West facing flat, bedroom"
+    },
+    {
+      "tourId": "kidsroom",
+      "name": "West facing flat, kids room"
     }
   ],
   "unitsFile": "data/tower-units.json",

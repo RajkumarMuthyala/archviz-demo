@@ -38,11 +38,18 @@
       "bedrooms": 3,
       "bathrooms": 3,
       "planImage": "media/flat-west/plan.jpg",
-      "openRoom": {
-        "name": "Bedroom",
-        "tourId": "bedroom",
-        "place": { "min": [-23.45, -3.05], "max": [-18.72, 1.05] }
-      }
+      "openRooms": [
+        {
+          "name": "Bedroom",
+          "tourId": "bedroom",
+          "place": { "min": [-23.45, -3.05], "max": [-18.72, 1.05] }
+        },
+        {
+          "name": "Kids room",
+          "tourId": "kidsroom",
+          "place": { "min": [-29.65, 7.1], "max": [-25.1, 11.55] }
+        }
+      ]
     }
   ],
   "units": [
@@ -161,13 +168,10 @@
     {"id":"t1-50b","name":"50B","floorId":"t1-floor-50","layoutId":"south-flat","facing":"south","sizeSqft":1230,"price":57900000,"status":"available","featureIds":["balcony"]},
     {"id":"t1-50c","name":"50C","floorId":"t1-floor-50","layoutId":"west-flat","facing":"west","sizeSqft":900,"price":42000000,"status":"available","featureIds":[]},
     {"id":"t1-51a","name":"51A","floorId":"t1-floor-51","layoutId":"east-flat","facing":"east","sizeSqft":580,"price":27100000,"status":"sold","featureIds":["balcony"]},
-    {"id":"t1-51b","name":"51B","floorId":"t1-floor-51","layoutId":"south-flat","facing":"south","sizeSqft":1030,"price":46600000,"status":"available","featureIds":["balcony"]},
     {"id":"t1-51c","name":"51C","floorId":"t1-floor-51","layoutId":"west-flat","facing":"west","sizeSqft":405,"price":19000000,"status":"available","featureIds":["balcony"]},
     {"id":"t1-52a","name":"52A","floorId":"t1-floor-52","layoutId":"east-flat","facing":"east","sizeSqft":905,"price":43900000,"status":"sold","featureIds":["balcony","terrace"]},
-    {"id":"t1-52b","name":"52B","floorId":"t1-floor-52","layoutId":"south-flat","facing":"south","sizeSqft":410,"price":18800000,"status":"available","featureIds":["balcony","terrace"]},
     {"id":"t1-52c","name":"52C","floorId":"t1-floor-52","layoutId":"west-flat","facing":"west","sizeSqft":630,"price":28800000,"status":"available","featureIds":["terrace"]},
     {"id":"t1-53a","name":"53A","floorId":"t1-floor-53","layoutId":"east-flat","facing":"east","sizeSqft":595,"price":28300000,"status":"available","featureIds":["balcony","terrace"]},
-    {"id":"t1-53b","name":"53B","floorId":"t1-floor-53","layoutId":"south-flat","facing":"south","sizeSqft":1310,"price":61200000,"status":"available","featureIds":["balcony","terrace","duplex"]},
     {"id":"t1-53c","name":"53C","floorId":"t1-floor-53","layoutId":"west-flat","facing":"west","sizeSqft":870,"price":42700000,"status":"reserved","featureIds":["terrace"]}
   ]
 }

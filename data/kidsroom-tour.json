@@ -1,0 +1,67 @@
+{
+  "version": 3,
+  "id": "kidsroom",
+  "name": "Kids room",
+  "viewer": {
+    "fovDegrees": 65,
+    "minFovDegrees": 30,
+    "maxFovDegrees": 75,
+    "maxPitchDegrees": 85,
+    "fadeMs": 400,
+    "eyeHeightM": 1.5
+  },
+  "plan": {
+    "image": "media/kidsroom/plan.jpg",
+    "widthM": 4.89,
+    "heightM": 4.81
+  },
+  "variants": [
+    {
+      "id": "day",
+      "name": "Daylight"
+    },
+    {
+      "id": "night",
+      "name": "Night"
+    }
+  ],
+  "defaultVariantId": "day",
+  "rooms": [
+    {
+      "id": "kidsroom",
+      "name": "Kids room"
+    }
+  ],
+  "points": [
+    {
+      "id": "kidsroom-a",
+      "roomId": "kidsroom",
+      "xM": 3.86,
+      "yM": 1.09,
+      "panoramas": {
+        "day": "media/kidsroom/day/kidsroom-a.jpg",
+        "night": "media/kidsroom/night/kidsroom-a.jpg"
+      },
+      "headingOffsetDegrees": 180
+    },
+    {
+      "id": "kidsroom-b",
+      "roomId": "kidsroom",
+      "xM": 2.66,
+      "yM": 2.44,
+      "panoramas": {
+        "day": "media/kidsroom/day/kidsroom-b.jpg",
+        "night": "media/kidsroom/night/kidsroom-b.jpg"
+      },
+      "headingOffsetDegrees": 180
+    }
+  ],
+  "connections": [
+    [
+      "kidsroom-a",
+      "kidsroom-b"
+    ]
+  ],
+  "startPointId": "kidsroom-a",
+  "startHeadingDegrees": 243
+}
