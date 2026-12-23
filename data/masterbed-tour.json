@@ -1,0 +1,51 @@
+{
+ "version": 3,
+ "id": "masterbed",
+ "name": "Master bedroom",
+ "viewer": {
+  "fovDegrees": 65,
+  "minFovDegrees": 30,
+  "maxFovDegrees": 75,
+  "maxPitchDegrees": 85,
+  "fadeMs": 400,
+  "eyeHeightM": 1.5
+ },
+ "plan": {
+  "image": "media/masterbed/plan.jpg",
+  "widthM": 5.96,
+  "heightM": 7.19
+ },
+ "variants": [
+  {
+   "id": "day",
+   "name": "Daylight"
+  },
+  {
+   "id": "night",
+   "name": "Night"
+  }
+ ],
+ "defaultVariantId": "day",
+ "rooms": [
+  {
+   "id": "masterbed",
+   "name": "Master bedroom"
+  }
+ ],
+ "points": [
+  {
+   "id": "masterbed-a",
+   "roomId": "masterbed",
+   "xM": 4.03,
+   "yM": 4.15,
+   "panoramas": {
+    "day": "media/masterbed/day/masterbed-a.jpg",
+    "night": "media/masterbed/night/masterbed-a.jpg"
+   },
+   "headingOffsetDegrees": 180
+  }
+ ],
+ "connections": [],
+ "startPointId": "masterbed-a",
+ "startHeadingDegrees": 230
+}

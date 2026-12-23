@@ -136,7 +136,7 @@
       },
       "file": "media/tower/palazzo/floor.glb",
       "picture": "media/tower/palazzo/floor.webp",
-      "most": 1.3926,
+      "most": 1.3818,
       "size": [
         76.1,
         2.6,
@@ -698,6 +698,10 @@
     {
       "tourId": "kidsroom",
       "name": "West facing flat, kids room"
+    },
+    {
+      "tourId": "masterbed",
+      "name": "West facing flat, master bedroom"
     }
   ],
   "unitsFile": "data/tower-units.json",

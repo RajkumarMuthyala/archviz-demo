@@ -48,6 +48,11 @@
           "name": "Kids room",
           "tourId": "kidsroom",
           "place": { "min": [-29.65, 7.1], "max": [-25.1, 11.55] }
+        },
+        {
+          "name": "Master bedroom",
+          "tourId": "masterbed",
+          "place": { "min": [-35.43, 7.22], "max": [-29.67, 11.64] }
         }
       ]
     }
