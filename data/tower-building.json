@@ -39,6 +39,7 @@
     "sunLux": 95000,
     "skyLux": 20000,
     "exposureEV100": 13.8,
+    "north": -27.52,
     "skies": {
       "day": "media/sky/day.webp",
       "night": "media/sky/night.webp"
@@ -59,11 +60,7 @@
       "bytes": 5896476,
       "replaces": [
         "Site"
-      ],
-      "credit": {
-        "text": "Map data © OpenStreetMap contributors",
-        "url": "https://www.openstreetmap.org/copyright"
-      }
+      ]
     },
     "layers": {
       "files": [
