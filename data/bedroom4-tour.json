@@ -1,0 +1,51 @@
+{
+ "version": 3,
+ "id": "bedroom4",
+ "name": "Bedroom 4",
+ "viewer": {
+  "fovDegrees": 65,
+  "minFovDegrees": 30,
+  "maxFovDegrees": 75,
+  "maxPitchDegrees": 85,
+  "fadeMs": 400,
+  "eyeHeightM": 1.5
+ },
+ "plan": {
+  "image": "media/bedroom4/plan.jpg",
+  "widthM": 6.0,
+  "heightM": 4.06
+ },
+ "variants": [
+  {
+   "id": "day",
+   "name": "Daylight"
+  },
+  {
+   "id": "night",
+   "name": "Night"
+  }
+ ],
+ "defaultVariantId": "day",
+ "rooms": [
+  {
+   "id": "bedroom4",
+   "name": "Bedroom 4"
+  }
+ ],
+ "points": [
+  {
+   "id": "bedroom4-a",
+   "roomId": "bedroom4",
+   "xM": 4.65,
+   "yM": 1.25,
+   "panoramas": {
+    "day": "media/bedroom4/day/bedroom4-a.jpg",
+    "night": "media/bedroom4/night/bedroom4-a.jpg"
+   },
+   "headingOffsetDegrees": 180
+  }
+ ],
+ "connections": [],
+ "startPointId": "bedroom4-a",
+ "startHeadingDegrees": 226
+}

@@ -1,0 +1,51 @@
+{
+ "version": 3,
+ "id": "westhall",
+ "name": "Main hall",
+ "viewer": {
+  "fovDegrees": 65,
+  "minFovDegrees": 30,
+  "maxFovDegrees": 75,
+  "maxPitchDegrees": 85,
+  "fadeMs": 400,
+  "eyeHeightM": 1.5
+ },
+ "plan": {
+  "image": "media/westhall/plan.jpg",
+  "widthM": 6.2,
+  "heightM": 10.6
+ },
+ "variants": [
+  {
+   "id": "day",
+   "name": "Daylight"
+  },
+  {
+   "id": "night",
+   "name": "Night"
+  }
+ ],
+ "defaultVariantId": "day",
+ "rooms": [
+  {
+   "id": "westhall",
+   "name": "Main hall"
+  }
+ ],
+ "points": [
+  {
+   "id": "westhall-a",
+   "roomId": "westhall",
+   "xM": 3.15,
+   "yM": 5.2,
+   "panoramas": {
+    "day": "media/westhall/day/westhall-a.jpg",
+    "night": "media/westhall/night/westhall-a.jpg"
+   },
+   "headingOffsetDegrees": 180
+  }
+ ],
+ "connections": [],
+ "startPointId": "westhall-a",
+ "startHeadingDegrees": 180
+}

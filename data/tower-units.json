@@ -53,6 +53,21 @@
           "name": "Master bedroom",
           "tourId": "masterbed",
           "place": { "min": [-35.43, 7.22], "max": [-29.67, 11.64] }
+        },
+        {
+          "name": "Bedroom 4",
+          "tourId": "bedroom4",
+          "place": { "min": [-35.39, -5.11], "max": [-29.5, -1.12] }
+        },
+        {
+          "name": "TV lounge",
+          "tourId": "tvlounge",
+          "place": { "min": [-35.39, -11.63], "max": [-29.5, -7.47] }
+        },
+        {
+          "name": "Main hall",
+          "tourId": "westhall",
+          "place": { "min": [-29.49, -11.62], "max": [-23.46, -1.16] }
         }
       ]
     }

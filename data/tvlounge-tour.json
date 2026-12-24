@@ -1,0 +1,51 @@
+{
+ "version": 3,
+ "id": "tvlounge",
+ "name": "TV lounge",
+ "viewer": {
+  "fovDegrees": 65,
+  "minFovDegrees": 30,
+  "maxFovDegrees": 75,
+  "maxPitchDegrees": 85,
+  "fadeMs": 400,
+  "eyeHeightM": 1.5
+ },
+ "plan": {
+  "image": "media/tvlounge/plan.jpg",
+  "widthM": 6.0,
+  "heightM": 4.26
+ },
+ "variants": [
+  {
+   "id": "day",
+   "name": "Daylight"
+  },
+  {
+   "id": "night",
+   "name": "Night"
+  }
+ ],
+ "defaultVariantId": "day",
+ "rooms": [
+  {
+   "id": "tvlounge",
+   "name": "TV lounge"
+  }
+ ],
+ "points": [
+  {
+   "id": "tvlounge-a",
+   "roomId": "tvlounge",
+   "xM": 4.95,
+   "yM": 2.9,
+   "panoramas": {
+    "day": "media/tvlounge/day/tvlounge-a.jpg",
+    "night": "media/tvlounge/night/tvlounge-a.jpg"
+   },
+   "headingOffsetDegrees": 180
+  }
+ ],
+ "connections": [],
+ "startPointId": "tvlounge-a",
+ "startHeadingDegrees": 312
+}
