@@ -1,51 +1,219 @@
 {
- "version": 3,
- "id": "masterbed",
- "name": "Master bedroom",
- "viewer": {
-  "fovDegrees": 65,
-  "minFovDegrees": 30,
-  "maxFovDegrees": 75,
-  "maxPitchDegrees": 85,
-  "fadeMs": 400,
-  "eyeHeightM": 1.5
- },
- "plan": {
-  "image": "media/masterbed/plan.jpg",
-  "widthM": 5.96,
-  "heightM": 7.19
- },
- "variants": [
-  {
-   "id": "day",
-   "name": "Daylight"
+  "version": 3,
+  "id": "masterbed",
+  "name": "Master bedroom",
+  "viewer": {
+    "fovDegrees": 65,
+    "minFovDegrees": 30,
+    "maxFovDegrees": 75,
+    "maxPitchDegrees": 85,
+    "fadeMs": 400,
+    "eyeHeightM": 1.5
   },
-  {
-   "id": "night",
-   "name": "Night"
-  }
- ],
- "defaultVariantId": "day",
- "rooms": [
-  {
-   "id": "masterbed",
-   "name": "Master bedroom"
-  }
- ],
- "points": [
-  {
-   "id": "masterbed-a",
-   "roomId": "masterbed",
-   "xM": 4.03,
-   "yM": 4.15,
-   "panoramas": {
-    "day": "media/masterbed/day/masterbed-a.jpg",
-    "night": "media/masterbed/night/masterbed-a.jpg"
-   },
-   "headingOffsetDegrees": 180
-  }
- ],
- "connections": [],
- "startPointId": "masterbed-a",
- "startHeadingDegrees": 230
+  "plan": {
+    "image": "media/westflat/plan.jpg",
+    "widthM": 17.1,
+    "heightM": 23.5
+  },
+  "variants": [
+    {
+      "id": "day",
+      "name": "Daylight"
+    },
+    {
+      "id": "night",
+      "name": "Night"
+    }
+  ],
+  "defaultVariantId": "day",
+  "rooms": [
+    {
+      "id": "westhall",
+      "name": "Main hall"
+    },
+    {
+      "id": "tvlounge",
+      "name": "TV lounge"
+    },
+    {
+      "id": "bedroom4",
+      "name": "Bedroom 4"
+    },
+    {
+      "id": "drawingroom",
+      "name": "Drawing room"
+    },
+    {
+      "id": "office",
+      "name": "Office"
+    },
+    {
+      "id": "bedroom",
+      "name": "Bedroom"
+    },
+    {
+      "id": "kidsroom",
+      "name": "Kids room"
+    },
+    {
+      "id": "masterbed",
+      "name": "Master bedroom"
+    }
+  ],
+  "points": [
+    {
+      "id": "westhall-a",
+      "roomId": "westhall",
+      "xM": 9.05,
+      "yM": 5.25,
+      "panoramas": {
+        "day": "media/westhall/day/westhall-a.jpg",
+        "night": "media/westhall/night/westhall-a.jpg"
+      },
+      "headingOffsetDegrees": 180
+    },
+    {
+      "id": "tvlounge-a",
+      "roomId": "tvlounge",
+      "xM": 4.95,
+      "yM": 2.95,
+      "panoramas": {
+        "day": "media/tvlounge/day/tvlounge-a.jpg",
+        "night": "media/tvlounge/night/tvlounge-a.jpg"
+      },
+      "headingOffsetDegrees": 180
+    },
+    {
+      "id": "bedroom4-a",
+      "roomId": "bedroom4",
+      "xM": 4.65,
+      "yM": 7.85,
+      "panoramas": {
+        "day": "media/bedroom4/day/bedroom4-a.jpg",
+        "night": "media/bedroom4/night/bedroom4-a.jpg"
+      },
+      "headingOffsetDegrees": 180
+    },
+    {
+      "id": "drawingroom-a",
+      "roomId": "drawingroom",
+      "xM": 14.51,
+      "yM": 4.75,
+      "panoramas": {
+        "day": "media/drawingroom/day/drawingroom-a.jpg",
+        "night": "media/drawingroom/night/drawingroom-a.jpg"
+      },
+      "headingOffsetDegrees": 180
+    },
+    {
+      "id": "office-a",
+      "roomId": "office",
+      "xM": 14.35,
+      "yM": 6.25,
+      "panoramas": {
+        "day": "media/office/day/office-a.jpg",
+        "night": "media/office/night/office-a.jpg"
+      },
+      "headingOffsetDegrees": 180
+    },
+    {
+      "id": "bedroom-a",
+      "roomId": "bedroom",
+      "xM": 13.15,
+      "yM": 9.9,
+      "panoramas": {
+        "day": "media/bedroom/day/bedroom-a.jpg",
+        "night": "media/bedroom/night/bedroom-a.jpg"
+      },
+      "headingOffsetDegrees": 180
+    },
+    {
+      "id": "bedroom-b",
+      "roomId": "bedroom",
+      "xM": 13.8,
+      "yM": 10.6,
+      "panoramas": {
+        "day": "media/bedroom/day/bedroom-b.jpg",
+        "night": "media/bedroom/night/bedroom-b.jpg"
+      },
+      "headingOffsetDegrees": 180
+    },
+    {
+      "id": "kidsroom-a",
+      "roomId": "kidsroom",
+      "xM": 9.5,
+      "yM": 19.75,
+      "panoramas": {
+        "day": "media/kidsroom/day/kidsroom-a.jpg",
+        "night": "media/kidsroom/night/kidsroom-a.jpg"
+      },
+      "headingOffsetDegrees": 180
+    },
+    {
+      "id": "kidsroom-b",
+      "roomId": "kidsroom",
+      "xM": 8.3,
+      "yM": 21.1,
+      "panoramas": {
+        "day": "media/kidsroom/day/kidsroom-b.jpg",
+        "night": "media/kidsroom/night/kidsroom-b.jpg"
+      },
+      "headingOffsetDegrees": 180
+    },
+    {
+      "id": "masterbed-a",
+      "roomId": "masterbed",
+      "xM": 3.95,
+      "yM": 20.45,
+      "panoramas": {
+        "day": "media/masterbed/day/masterbed-a.jpg",
+        "night": "media/masterbed/night/masterbed-a.jpg"
+      },
+      "headingOffsetDegrees": 180
+    }
+  ],
+  "connections": [
+    [
+      "westhall-a",
+      "tvlounge-a"
+    ],
+    [
+      "westhall-a",
+      "bedroom4-a"
+    ],
+    [
+      "westhall-a",
+      "drawingroom-a"
+    ],
+    [
+      "westhall-a",
+      "bedroom-a"
+    ],
+    [
+      "westhall-a",
+      "kidsroom-a"
+    ],
+    [
+      "westhall-a",
+      "masterbed-a"
+    ],
+    [
+      "drawingroom-a",
+      "office-a"
+    ],
+    [
+      "bedroom-a",
+      "bedroom-b"
+    ],
+    [
+      "kidsroom-a",
+      "kidsroom-b"
+    ],
+    [
+      "tvlounge-a",
+      "bedroom4-a"
+    ]
+  ],
+  "startPointId": "masterbed-a",
+  "startHeadingDegrees": 230
 }

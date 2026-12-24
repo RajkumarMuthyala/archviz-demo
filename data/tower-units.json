@@ -68,6 +68,16 @@
           "name": "Main hall",
           "tourId": "westhall",
           "place": { "min": [-29.49, -11.62], "max": [-23.46, -1.16] }
+        },
+        {
+          "name": "Drawing room",
+          "tourId": "drawingroom",
+          "place": { "min": [-23.39, -11.48], "max": [-18.43, -5.90] }
+        },
+        {
+          "name": "Office",
+          "tourId": "office",
+          "place": { "min": [-21.58, -5.88], "max": [-18.43, -3.15] }
         }
       ]
     }

@@ -133,7 +133,7 @@
       },
       "file": "media/tower/palazzo/floor.glb",
       "picture": "media/tower/palazzo/floor.webp",
-      "most": 1.3477,
+      "most": 1.3525,
       "size": [
         76.1,
         2.6,
@@ -711,6 +711,14 @@
     {
       "tourId": "westhall",
       "name": "West facing flat, main hall"
+    },
+    {
+      "tourId": "drawingroom",
+      "name": "West facing flat, drawing room"
+    },
+    {
+      "tourId": "office",
+      "name": "West facing flat, office"
     }
   ],
   "unitsFile": "data/tower-units.json",
